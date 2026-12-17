@@ -1,0 +1,17 @@
+# Downloaded NHANES files and all generated outputs
+data/raw/
+results/
+
+# Participant-level intermediate files
+*.parquet
+*.npz
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/

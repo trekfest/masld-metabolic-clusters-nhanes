@@ -1,0 +1,7695 @@
+{
+ "_note": "Aggregate values from the original analysis outputs used for the paper. No participant-level data.",
+ "cohort_flow": [
+  {
+   "step": "Initial eligible population",
+   "n": 2457,
+   "excluded": 0
+  },
+  {
+   "step": "Excluded historical 11 participants",
+   "n": 2446,
+   "excluded": 11
+  },
+  {
+   "step": "Excluded confirmed insulin therapy",
+   "n": 2327,
+   "excluded": 119
+  },
+  {
+   "step": "Excluded unknown insulin status",
+   "n": 2327,
+   "excluded": 0
+  },
+  {
+   "step": "Effective blood fasting 8 to <24 h confirmed",
+   "n": 1319,
+   "excluded": 1008
+  },
+  {
+   "step": "Complete features A",
+   "n": 1082,
+   "excluded": 237
+  },
+  {
+   "step": "Complete features B",
+   "n": 1075,
+   "excluded": 244
+  },
+  {
+   "step": "Complete features C",
+   "n": 1082,
+   "excluded": 237
+  },
+  {
+   "step": "Complete features D",
+   "n": 1075,
+   "excluded": 244
+  }
+ ],
+ "cluster_sizes": {
+  "common_A": [
+   446,
+   327,
+   254,
+   48
+  ],
+  "common_B": [
+   290,
+   389,
+   348,
+   48
+  ],
+  "common_C": [
+   414,
+   340,
+   278,
+   43
+  ],
+  "common_D": [
+   322,
+   368,
+   337,
+   48
+  ],
+  "max_A": [
+   332,
+   403,
+   297,
+   50
+  ],
+  "max_B": [
+   290,
+   389,
+   348,
+   48
+  ],
+  "max_C": [
+   420,
+   364,
+   251,
+   47
+  ],
+  "max_D": [
+   322,
+   368,
+   337,
+   48
+  ]
+ },
+ "liver_global": [
+  {
+   "run": "common_A",
+   "outcome": "log_lsm",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 7.8238945386808175e-25,
+   "unadjusted_p": 1.137569572730844e-28,
+   "adjusted_p_holm": 5.930883414098482e-24,
+   "unadjusted_p_holm": 9.100556581846751e-28
+  },
+  {
+   "run": "common_A",
+   "outcome": "ALT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 3.254676075813857e-10,
+   "unadjusted_p": 2.846094417225543e-15,
+   "adjusted_p_holm": 9.438560619860185e-09,
+   "unadjusted_p_holm": 9.107502135121739e-14
+  },
+  {
+   "run": "common_A",
+   "outcome": "AST",
+   "n": 1073,
+   "events": null,
+   "adjusted_p": 0.5758418471258913,
+   "unadjusted_p": 0.0534657158274716,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.2138628633098866
+  },
+  {
+   "run": "common_A",
+   "outcome": "platelets",
+   "n": 1070,
+   "events": null,
+   "adjusted_p": 0.0005457218819108,
+   "unadjusted_p": 0.0119192082026803,
+   "adjusted_p_holm": 0.0060029407010192,
+   "unadjusted_p_holm": 0.0776007314131783
+  },
+  {
+   "run": "common_A",
+   "outcome": "albumin",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 2.3632466512017385e-10,
+   "unadjusted_p": 1.3018438129137072e-11,
+   "adjusted_p_holm": 7.089739953605215e-09,
+   "unadjusted_p_holm": 3.6451626761583803e-10
+  },
+  {
+   "run": "common_A",
+   "outcome": "GGT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 1.490047967669054e-12,
+   "unadjusted_p": 3.21967425436657e-21,
+   "adjusted_p_holm": 5.0661630900747833e-11,
+   "unadjusted_p_holm": 1.287869701746628e-19
+  },
+  {
+   "run": "common_A",
+   "outcome": "FIB4",
+   "n": 901,
+   "events": null,
+   "adjusted_p": 8.404580085803336e-05,
+   "unadjusted_p": 0.0005680852925665,
+   "adjusted_p_holm": 0.0015128244154446,
+   "unadjusted_p_holm": 0.0077
+  },
+  {
+   "run": "common_A",
+   "outcome": "bilirubin",
+   "n": 1068,
+   "events": null,
+   "adjusted_p": 0.3236822409736537,
+   "unadjusted_p": 0.1799553674686736,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.539866102406021
+  },
+  {
+   "run": "common_A",
+   "outcome": "ALP",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 2.2331137222060815e-08,
+   "unadjusted_p": 5.140156117148637e-07,
+   "adjusted_p_holm": 5.806095677735813e-07,
+   "unadjusted_p_holm": 1.2336374681156728e-05
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge8",
+   "n": 1075,
+   "events": 138.0,
+   "adjusted_p": 4.2012569259112256e-15,
+   "unadjusted_p": 5e-05,
+   "adjusted_p_holm": 1.6384902011053782e-13,
+   "unadjusted_p_holm": 0.00105
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "n": 1075,
+   "events": 42.0,
+   "adjusted_p": 0.001,
+   "unadjusted_p": 5e-05,
+   "adjusted_p_holm": 0.004,
+   "unadjusted_p_holm": 0.0002
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge15",
+   "n": 1075,
+   "events": 17.0,
+   "adjusted_p": 0.0003384111274693,
+   "unadjusted_p": 0.00065,
+   "adjusted_p_holm": 0.0047377557845715,
+   "unadjusted_p_holm": 0.0077
+  },
+  {
+   "run": "common_B",
+   "outcome": "log_lsm",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 7.413604267623103e-25,
+   "unadjusted_p": 2.81922535206524e-27,
+   "adjusted_p_holm": 5.930883414098482e-24,
+   "unadjusted_p_holm": 1.973457746445668e-26
+  },
+  {
+   "run": "common_B",
+   "outcome": "ALT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 7.84212071064017e-11,
+   "unadjusted_p": 1.1846764681987107e-14,
+   "adjusted_p_holm": 2.5094786274048542e-09,
+   "unadjusted_p_holm": 3.6724970514160045e-13
+  },
+  {
+   "run": "common_B",
+   "outcome": "AST",
+   "n": 1073,
+   "events": null,
+   "adjusted_p": 0.0877360920636568,
+   "unadjusted_p": 0.0110858187733111,
+   "adjusted_p_holm": 0.6141526444455983,
+   "unadjusted_p_holm": 0.0776007314131783
+  },
+  {
+   "run": "common_B",
+   "outcome": "platelets",
+   "n": 1070,
+   "events": null,
+   "adjusted_p": 0.0002915873788306,
+   "unadjusted_p": 0.0018377252350948,
+   "adjusted_p_holm": 0.0043738106824604,
+   "unadjusted_p_holm": 0.0183772523509487
+  },
+  {
+   "run": "common_B",
+   "outcome": "albumin",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 4.010009495144074e-07,
+   "unadjusted_p": 1.8566630567469017e-10,
+   "adjusted_p_holm": 8.822020889316962e-06,
+   "unadjusted_p_holm": 5.012990253216635e-09
+  },
+  {
+   "run": "common_B",
+   "outcome": "GGT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 1.994653421411258e-13,
+   "unadjusted_p": 2.837786731030156e-19,
+   "adjusted_p_holm": 7.380217659221654e-12,
+   "unadjusted_p_holm": 1.0783589577914593e-17
+  },
+  {
+   "run": "common_B",
+   "outcome": "FIB4",
+   "n": 901,
+   "events": null,
+   "adjusted_p": 3.1944754066964205e-07,
+   "unadjusted_p": 1.0773910630610752e-18,
+   "adjusted_p_holm": 7.347293435401767e-06,
+   "unadjusted_p_holm": 3.986346933325978e-17
+  },
+  {
+   "run": "common_B",
+   "outcome": "bilirubin",
+   "n": 1068,
+   "events": null,
+   "adjusted_p": 0.2361753733457338,
+   "unadjusted_p": 0.3166890427435994,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.539866102406021
+  },
+  {
+   "run": "common_B",
+   "outcome": "ALP",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 0.0003755596217121,
+   "unadjusted_p": 0.0001670177349757,
+   "adjusted_p_holm": 0.0048822750822583,
+   "unadjusted_p_holm": 0.0026722837596113
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge8",
+   "n": 1075,
+   "events": 138.0,
+   "adjusted_p": 3.008381337743627e-14,
+   "unadjusted_p": 5e-05,
+   "adjusted_p_holm": 1.1431849083425785e-12,
+   "unadjusted_p_holm": 0.00105
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "n": 1075,
+   "events": 42.0,
+   "adjusted_p": 0.001,
+   "unadjusted_p": 0.00065,
+   "adjusted_p_holm": 0.004,
+   "unadjusted_p_holm": 0.0013
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge15",
+   "n": 1075,
+   "events": 17.0,
+   "adjusted_p": 0.0008706321427576,
+   "unadjusted_p": 0.00055,
+   "adjusted_p_holm": 0.0078356892848192,
+   "unadjusted_p_holm": 0.0077
+  },
+  {
+   "run": "common_C",
+   "outcome": "log_lsm",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 7.752940985201318e-23,
+   "unadjusted_p": 2.877154631973213e-25,
+   "adjusted_p_holm": 4.651764591120791e-22,
+   "unadjusted_p_holm": 1.726292779183928e-24
+  },
+  {
+   "run": "common_C",
+   "outcome": "ALT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 3.9191912415265495e-08,
+   "unadjusted_p": 2.761508713157735e-13,
+   "adjusted_p_holm": 9.797978103816373e-07,
+   "unadjusted_p_holm": 8.284526139473204e-12
+  },
+  {
+   "run": "common_C",
+   "outcome": "AST",
+   "n": 1073,
+   "events": null,
+   "adjusted_p": 0.6204014455064795,
+   "unadjusted_p": 0.0293823847881366,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.146911923940683
+  },
+  {
+   "run": "common_C",
+   "outcome": "platelets",
+   "n": 1070,
+   "events": null,
+   "adjusted_p": 3.504471301888417e-05,
+   "unadjusted_p": 2.6195279849401947e-06,
+   "adjusted_p_holm": 0.0006658495473587,
+   "unadjusted_p_holm": 6.024914365362448e-05
+  },
+  {
+   "run": "common_C",
+   "outcome": "albumin",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 3.7997443821655026e-15,
+   "unadjusted_p": 6.7234486030317256e-18,
+   "adjusted_p_holm": 1.5198977528662017e-13,
+   "unadjusted_p_holm": 2.2859725250307864e-16
+  },
+  {
+   "run": "common_C",
+   "outcome": "GGT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 8.070336763348769e-13,
+   "unadjusted_p": 1.3216560359410348e-20,
+   "adjusted_p_holm": 2.824617867172069e-11,
+   "unadjusted_p_holm": 5.154458540170037e-19
+  },
+  {
+   "run": "common_C",
+   "outcome": "FIB4",
+   "n": 901,
+   "events": null,
+   "adjusted_p": 0.0001603683967995,
+   "unadjusted_p": 0.0001270007523431,
+   "adjusted_p_holm": 0.0025798098456227,
+   "unadjusted_p_holm": 0.0021590127898329
+  },
+  {
+   "run": "common_C",
+   "outcome": "bilirubin",
+   "n": 1068,
+   "events": null,
+   "adjusted_p": 0.1770006166775682,
+   "unadjusted_p": 0.0059256504591632,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.0474052036733059
+  },
+  {
+   "run": "common_C",
+   "outcome": "ALP",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 2.3799240740726638e-09,
+   "unadjusted_p": 2.177527317711881e-09,
+   "adjusted_p_holm": 6.425794999996192e-08,
+   "unadjusted_p_holm": 5.661571026050892e-08
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge8",
+   "n": 1075,
+   "events": 138.0,
+   "adjusted_p": 1.3540641295152301e-09,
+   "unadjusted_p": 5e-05,
+   "adjusted_p_holm": 3.791379562642644e-08,
+   "unadjusted_p_holm": 0.00105
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "n": 1075,
+   "events": 42.0,
+   "adjusted_p": 0.001,
+   "unadjusted_p": 0.00015,
+   "adjusted_p_holm": 0.004,
+   "unadjusted_p_holm": 0.00045
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge15",
+   "n": 1075,
+   "events": 17.0,
+   "adjusted_p": 0.0003909283007164,
+   "unadjusted_p": 0.00035,
+   "adjusted_p_holm": 0.0048822750822583,
+   "unadjusted_p_holm": 0.00525
+  },
+  {
+   "run": "common_D",
+   "outcome": "log_lsm",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 1.4884918499043083e-20,
+   "unadjusted_p": 7.339635532604583e-23,
+   "adjusted_p_holm": 7.442459249521542e-20,
+   "unadjusted_p_holm": 3.669817766302292e-22
+  },
+  {
+   "run": "common_D",
+   "outcome": "ALT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 5.992554694295506e-08,
+   "unadjusted_p": 5.604092595566603e-13,
+   "adjusted_p_holm": 1.4382131266309214e-06,
+   "unadjusted_p_holm": 1.6251868527143145e-11
+  },
+  {
+   "run": "common_D",
+   "outcome": "AST",
+   "n": 1073,
+   "events": null,
+   "adjusted_p": 0.4753790517299977,
+   "unadjusted_p": 0.2323557670730736,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.539866102406021
+  },
+  {
+   "run": "common_D",
+   "outcome": "platelets",
+   "n": 1070,
+   "events": null,
+   "adjusted_p": 2.2112576270360265e-06,
+   "unadjusted_p": 2.1362024841531237e-05,
+   "adjusted_p_holm": 4.566106490788217e-05,
+   "unadjusted_p_holm": 0.0004699645465136
+  },
+  {
+   "run": "common_D",
+   "outcome": "albumin",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 1.2042618057356127e-11,
+   "unadjusted_p": 3.1708882370490496e-18,
+   "adjusted_p_holm": 3.9740639589275214e-10,
+   "unadjusted_p_holm": 1.1098108829671671e-16
+  },
+  {
+   "run": "common_D",
+   "outcome": "GGT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 4.2800869231641523e-13,
+   "unadjusted_p": 2.9585814463718212e-18,
+   "adjusted_p_holm": 1.540831292339095e-11,
+   "unadjusted_p_holm": 1.0650893206938556e-16
+  },
+  {
+   "run": "common_D",
+   "outcome": "FIB4",
+   "n": 901,
+   "events": null,
+   "adjusted_p": 0.0001517535203307,
+   "unadjusted_p": 7.50458990143556e-17,
+   "adjusted_p_holm": 0.0025798098456227,
+   "unadjusted_p_holm": 2.476514667473735e-15
+  },
+  {
+   "run": "common_D",
+   "outcome": "bilirubin",
+   "n": 1068,
+   "events": null,
+   "adjusted_p": 0.0145835302375159,
+   "unadjusted_p": 0.0036089265270669,
+   "adjusted_p_holm": 0.1166682419001279,
+   "unadjusted_p_holm": 0.0324803387436021
+  },
+  {
+   "run": "common_D",
+   "outcome": "ALP",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 2.174336424184865e-06,
+   "unadjusted_p": 6.481320385308404e-08,
+   "adjusted_p_holm": 4.566106490788217e-05,
+   "unadjusted_p_holm": 1.620330096327101e-06
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge8",
+   "n": 1075,
+   "events": 138.0,
+   "adjusted_p": 8.224885276483822e-11,
+   "unadjusted_p": 5e-05,
+   "adjusted_p_holm": 2.5497144357099847e-09,
+   "unadjusted_p_holm": 0.00105
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "n": 1075,
+   "events": 42.0,
+   "adjusted_p": 0.001,
+   "unadjusted_p": 0.0009,
+   "adjusted_p_holm": 0.004,
+   "unadjusted_p_holm": 0.0013
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge15",
+   "n": 1075,
+   "events": 17.0,
+   "adjusted_p": 0.0007296312249091,
+   "unadjusted_p": 0.00055,
+   "adjusted_p_holm": 0.0072963122490913,
+   "unadjusted_p_holm": 0.0077
+  },
+  {
+   "run": "max_A",
+   "outcome": "log_lsm",
+   "n": 1082,
+   "events": null,
+   "adjusted_p": 2.3673556635250336e-26,
+   "unadjusted_p": 2.954135157266874e-28,
+   "adjusted_p_holm": 1.8938845308200268e-25,
+   "unadjusted_p_holm": 2.3633081258135e-27
+  },
+  {
+   "run": "max_A",
+   "outcome": "ALT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 1.4401081874531597e-12,
+   "unadjusted_p": 9.595598691109859e-18,
+   "adjusted_p_holm": 4.752357018595427e-11,
+   "unadjusted_p_holm": 3.166547568066254e-16
+  },
+  {
+   "run": "max_A",
+   "outcome": "AST",
+   "n": 1073,
+   "events": null,
+   "adjusted_p": 0.3498796199913446,
+   "unadjusted_p": 0.0773037023479737,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.309214809391895
+  },
+  {
+   "run": "max_A",
+   "outcome": "platelets",
+   "n": 1077,
+   "events": null,
+   "adjusted_p": 0.0006430772145676,
+   "unadjusted_p": 0.0245751698998326,
+   "adjusted_p_holm": 0.0070738493602439,
+   "unadjusted_p_holm": 0.1228758494991633
+  },
+  {
+   "run": "max_A",
+   "outcome": "albumin",
+   "n": 1082,
+   "events": null,
+   "adjusted_p": 2.218739300608336e-07,
+   "unadjusted_p": 3.06324498463715e-08,
+   "adjusted_p_holm": 5.546848251520839e-06,
+   "unadjusted_p_holm": 7.96443696005659e-07
+  },
+  {
+   "run": "max_A",
+   "outcome": "GGT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 7.225969092167476e-13,
+   "unadjusted_p": 1.7811966200539787e-20,
+   "adjusted_p_holm": 2.4568294913369417e-11,
+   "unadjusted_p_holm": 6.946666818210517e-19
+  },
+  {
+   "run": "max_A",
+   "outcome": "FIB4",
+   "n": 901,
+   "events": null,
+   "adjusted_p": 6.974675698771032e-06,
+   "unadjusted_p": 6.407170006571947e-05,
+   "adjusted_p_holm": 0.0001325188382766,
+   "unadjusted_p_holm": 0.0010892189011172
+  },
+  {
+   "run": "max_A",
+   "outcome": "bilirubin",
+   "n": 1068,
+   "events": null,
+   "adjusted_p": 0.4792943835868842,
+   "unadjusted_p": 0.2691802641668022,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.6970673012192208
+  },
+  {
+   "run": "max_A",
+   "outcome": "ALP",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 3.92785697568956e-07,
+   "unadjusted_p": 2.6224992623574826e-06,
+   "adjusted_p_holm": 9.034071044085987e-06,
+   "unadjusted_p_holm": 6.03174830342221e-05
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge8",
+   "n": 1082,
+   "events": 138.0,
+   "adjusted_p": 1.4210120417735807e-14,
+   "unadjusted_p": 5e-05,
+   "adjusted_p_holm": 5.541946962916966e-13,
+   "unadjusted_p_holm": 0.00105
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "n": 1082,
+   "events": 42.0,
+   "adjusted_p": 0.001,
+   "unadjusted_p": 0.0001,
+   "adjusted_p_holm": 0.004,
+   "unadjusted_p_holm": 0.0003
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge15",
+   "n": 1082,
+   "events": 17.0,
+   "adjusted_p": 0.0002627354624846,
+   "unadjusted_p": 0.0003,
+   "adjusted_p_holm": 0.0036782964747855,
+   "unadjusted_p_holm": 0.0039
+  },
+  {
+   "run": "max_B",
+   "outcome": "log_lsm",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 7.413604267623103e-25,
+   "unadjusted_p": 2.81922535206524e-27,
+   "adjusted_p_holm": 5.189522987336172e-24,
+   "unadjusted_p_holm": 1.973457746445668e-26
+  },
+  {
+   "run": "max_B",
+   "outcome": "ALT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 7.84212071064017e-11,
+   "unadjusted_p": 1.1846764681987107e-14,
+   "adjusted_p_holm": 2.4310574202984527e-09,
+   "unadjusted_p_holm": 3.6724970514160045e-13
+  },
+  {
+   "run": "max_B",
+   "outcome": "AST",
+   "n": 1073,
+   "events": null,
+   "adjusted_p": 0.0877360920636568,
+   "unadjusted_p": 0.0110858187733111,
+   "adjusted_p_holm": 0.6141526444455983,
+   "unadjusted_p_holm": 0.0776007314131783
+  },
+  {
+   "run": "max_B",
+   "outcome": "platelets",
+   "n": 1070,
+   "events": null,
+   "adjusted_p": 0.0002915873788306,
+   "unadjusted_p": 0.0018377252350948,
+   "adjusted_p_holm": 0.003790635924799,
+   "unadjusted_p_holm": 0.0183772523509487
+  },
+  {
+   "run": "max_B",
+   "outcome": "albumin",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 4.010009495144074e-07,
+   "unadjusted_p": 1.8566630567469017e-10,
+   "adjusted_p_holm": 9.034071044085987e-06,
+   "unadjusted_p_holm": 5.198656558891326e-09
+  },
+  {
+   "run": "max_B",
+   "outcome": "GGT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 1.994653421411258e-13,
+   "unadjusted_p": 2.837786731030156e-19,
+   "adjusted_p_holm": 7.380217659221654e-12,
+   "unadjusted_p_holm": 1.0499810904811579e-17
+  },
+  {
+   "run": "max_B",
+   "outcome": "FIB4",
+   "n": 901,
+   "events": null,
+   "adjusted_p": 3.1944754066964205e-07,
+   "unadjusted_p": 1.0773910630610752e-18,
+   "adjusted_p_holm": 7.666740976071408e-06,
+   "unadjusted_p_holm": 3.878607827019871e-17
+  },
+  {
+   "run": "max_B",
+   "outcome": "bilirubin",
+   "n": 1068,
+   "events": null,
+   "adjusted_p": 0.2361753733457338,
+   "unadjusted_p": 0.3166890427435994,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.6970673012192208
+  },
+  {
+   "run": "max_B",
+   "outcome": "ALP",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 0.0003755596217121,
+   "unadjusted_p": 0.0001670177349757,
+   "adjusted_p_holm": 0.0045067154605461,
+   "unadjusted_p_holm": 0.0023382482896599
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge8",
+   "n": 1075,
+   "events": 138.0,
+   "adjusted_p": 3.008381337743627e-14,
+   "unadjusted_p": 5e-05,
+   "adjusted_p_holm": 1.1431849083425785e-12,
+   "unadjusted_p_holm": 0.00105
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "n": 1075,
+   "events": 42.0,
+   "adjusted_p": 0.001,
+   "unadjusted_p": 0.00065,
+   "adjusted_p_holm": 0.004,
+   "unadjusted_p_holm": 0.0013
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge15",
+   "n": 1075,
+   "events": 17.0,
+   "adjusted_p": 0.0008706321427576,
+   "unadjusted_p": 0.00055,
+   "adjusted_p_holm": 0.0078356892848192,
+   "unadjusted_p_holm": 0.0066
+  },
+  {
+   "run": "max_C",
+   "outcome": "log_lsm",
+   "n": 1082,
+   "events": null,
+   "adjusted_p": 5.620091709717613e-22,
+   "unadjusted_p": 1.7301579510385548e-23,
+   "adjusted_p_holm": 3.372055025830568e-21,
+   "unadjusted_p_holm": 1.0380947706231328e-22
+  },
+  {
+   "run": "max_C",
+   "outcome": "ALT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 2.2757521250941866e-08,
+   "unadjusted_p": 1.150324852182717e-13,
+   "adjusted_p_holm": 6.144530737754304e-07,
+   "unadjusted_p_holm": 3.45097455654815e-12
+  },
+  {
+   "run": "max_C",
+   "outcome": "AST",
+   "n": 1073,
+   "events": null,
+   "adjusted_p": 0.5084760447791605,
+   "unadjusted_p": 0.0174587636030202,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.1047525816181216
+  },
+  {
+   "run": "max_C",
+   "outcome": "platelets",
+   "n": 1077,
+   "events": null,
+   "adjusted_p": 3.311186384568661e-05,
+   "unadjusted_p": 8.750117892115957e-07,
+   "adjusted_p_holm": 0.0005960135492223,
+   "unadjusted_p_holm": 2.1000282941078297e-05
+  },
+  {
+   "run": "max_C",
+   "outcome": "albumin",
+   "n": 1082,
+   "events": null,
+   "adjusted_p": 1.335405539401643e-16,
+   "unadjusted_p": 1.358926700468059e-19,
+   "adjusted_p_holm": 5.341622157606573e-15,
+   "unadjusted_p_holm": 5.163921461778624e-18
+  },
+  {
+   "run": "max_C",
+   "outcome": "GGT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 6.255953133960151e-13,
+   "unadjusted_p": 3.926942509424551e-21,
+   "adjusted_p_holm": 2.1895835968860528e-11,
+   "unadjusted_p_holm": 1.5707770037698204e-19
+  },
+  {
+   "run": "max_C",
+   "outcome": "FIB4",
+   "n": 901,
+   "events": null,
+   "adjusted_p": 0.000174820415543,
+   "unadjusted_p": 6.545468191236139e-05,
+   "adjusted_p_holm": 0.002622306233145,
+   "unadjusted_p_holm": 0.0010892189011172
+  },
+  {
+   "run": "max_C",
+   "outcome": "bilirubin",
+   "n": 1068,
+   "events": null,
+   "adjusted_p": 0.2212842638490905,
+   "unadjusted_p": 0.0030635391134336,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.0275718520209031
+  },
+  {
+   "run": "max_C",
+   "outcome": "ALP",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 3.6571959566774425e-10,
+   "unadjusted_p": 2.9612785711592956e-10,
+   "adjusted_p_holm": 1.0605868274364584e-08,
+   "unadjusted_p_holm": 7.995452142130099e-09
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge8",
+   "n": 1082,
+   "events": 138.0,
+   "adjusted_p": 1.1142777399660743e-09,
+   "unadjusted_p": 5e-05,
+   "adjusted_p_holm": 3.1199776719050083e-08,
+   "unadjusted_p_holm": 0.00105
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "n": 1082,
+   "events": 42.0,
+   "adjusted_p": 0.001,
+   "unadjusted_p": 5e-05,
+   "adjusted_p_holm": 0.004,
+   "unadjusted_p_holm": 0.0002
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge15",
+   "n": 1082,
+   "events": 17.0,
+   "adjusted_p": 6.142189977876283e-05,
+   "unadjusted_p": 0.0001,
+   "adjusted_p_holm": 0.0010441722962389,
+   "unadjusted_p_holm": 0.0015
+  },
+  {
+   "run": "max_D",
+   "outcome": "log_lsm",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 1.4884918499043083e-20,
+   "unadjusted_p": 7.339635532604583e-23,
+   "adjusted_p_holm": 7.442459249521542e-20,
+   "unadjusted_p_holm": 3.669817766302292e-22
+  },
+  {
+   "run": "max_D",
+   "outcome": "ALT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 5.992554694295506e-08,
+   "unadjusted_p": 5.604092595566603e-13,
+   "adjusted_p_holm": 1.5580642205168315e-06,
+   "unadjusted_p_holm": 1.6251868527143145e-11
+  },
+  {
+   "run": "max_D",
+   "outcome": "AST",
+   "n": 1073,
+   "events": null,
+   "adjusted_p": 0.4753790517299977,
+   "unadjusted_p": 0.2323557670730736,
+   "adjusted_p_holm": 1.0,
+   "unadjusted_p_holm": 0.6970673012192208
+  },
+  {
+   "run": "max_D",
+   "outcome": "platelets",
+   "n": 1070,
+   "events": null,
+   "adjusted_p": 2.2112576270360265e-06,
+   "unadjusted_p": 2.1362024841531237e-05,
+   "adjusted_p_holm": 4.566106490788217e-05,
+   "unadjusted_p_holm": 0.0004699645465136
+  },
+  {
+   "run": "max_D",
+   "outcome": "albumin",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 1.2042618057356127e-11,
+   "unadjusted_p": 3.1708882370490496e-18,
+   "adjusted_p_holm": 3.8536377783539607e-10,
+   "unadjusted_p_holm": 1.0781020005966767e-16
+  },
+  {
+   "run": "max_D",
+   "outcome": "GGT",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 4.2800869231641523e-13,
+   "unadjusted_p": 2.9585814463718212e-18,
+   "adjusted_p_holm": 1.540831292339095e-11,
+   "unadjusted_p_holm": 1.0355035062301371e-16
+  },
+  {
+   "run": "max_D",
+   "outcome": "FIB4",
+   "n": 901,
+   "events": null,
+   "adjusted_p": 0.0001517535203307,
+   "unadjusted_p": 7.50458990143556e-17,
+   "adjusted_p_holm": 0.002428056325292,
+   "unadjusted_p_holm": 2.4014687684593797e-15
+  },
+  {
+   "run": "max_D",
+   "outcome": "bilirubin",
+   "n": 1068,
+   "events": null,
+   "adjusted_p": 0.0145835302375159,
+   "unadjusted_p": 0.0036089265270669,
+   "adjusted_p_holm": 0.1166682419001279,
+   "unadjusted_p_holm": 0.0288714122165352
+  },
+  {
+   "run": "max_D",
+   "outcome": "ALP",
+   "n": 1075,
+   "events": null,
+   "adjusted_p": 2.174336424184865e-06,
+   "unadjusted_p": 6.481320385308404e-08,
+   "adjusted_p_holm": 4.566106490788217e-05,
+   "unadjusted_p_holm": 1.620330096327101e-06
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge8",
+   "n": 1075,
+   "events": 138.0,
+   "adjusted_p": 8.224885276483822e-11,
+   "unadjusted_p": 5e-05,
+   "adjusted_p_holm": 2.467465582945146e-09,
+   "unadjusted_p_holm": 0.00105
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "n": 1075,
+   "events": 42.0,
+   "adjusted_p": 0.001,
+   "unadjusted_p": 0.0009,
+   "adjusted_p_holm": 0.004,
+   "unadjusted_p_holm": 0.0013
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge15",
+   "n": 1075,
+   "events": 17.0,
+   "adjusted_p": 0.0007296312249091,
+   "unadjusted_p": 0.00055,
+   "adjusted_p_holm": 0.0072963122490913,
+   "unadjusted_p_holm": 0.0066
+  }
+ ],
+ "liver_thresholds": [
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge8",
+   "group": 0,
+   "events": 32,
+   "n": 446,
+   "percent": 7.174887892376682,
+   "low": 4.959076579474008,
+   "high": 9.978072357689904
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge8",
+   "group": 1,
+   "events": 25,
+   "n": 327,
+   "percent": 7.64525993883792,
+   "low": 5.008497416854218,
+   "high": 11.079176864756814
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge8",
+   "group": 2,
+   "events": 73,
+   "n": 254,
+   "percent": 28.74015748031496,
+   "low": 23.255377946717942,
+   "high": 34.72880467601403
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge8",
+   "group": 3,
+   "events": 8,
+   "n": 48,
+   "percent": 16.666666666666668,
+   "low": 7.481086039959312,
+   "high": 30.22224135298802
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group": 0,
+   "events": 6,
+   "n": 446,
+   "percent": 1.345291479820628,
+   "low": 0.4952556138022108,
+   "high": 2.9050107686203037
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "events": 8,
+   "n": 327,
+   "percent": 2.4464831804281344,
+   "low": 1.0620027494284208,
+   "high": 4.763456833937858
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "events": 24,
+   "n": 254,
+   "percent": 9.448818897637794,
+   "low": 6.1481892549087,
+   "high": 13.732577969895896
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "events": 4,
+   "n": 48,
+   "percent": 8.333333333333334,
+   "low": 2.3173495136761004,
+   "high": 19.98280141993809
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge15",
+   "group": 0,
+   "events": 3,
+   "n": 446,
+   "percent": 0.672645739910314,
+   "low": 0.1389311148134653,
+   "high": 1.9530823856361936
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge15",
+   "group": 1,
+   "events": 1,
+   "n": 327,
+   "percent": 0.3058103975535168,
+   "low": 0.0077421492050177,
+   "high": 1.6920035638371915
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge15",
+   "group": 2,
+   "events": 9,
+   "n": 254,
+   "percent": 3.543307086614173,
+   "low": 1.6327961631180037,
+   "high": 6.619510501284259
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge15",
+   "group": 3,
+   "events": 4,
+   "n": 48,
+   "percent": 8.333333333333334,
+   "low": 2.3173495136761004,
+   "high": 19.98280141993809
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge8",
+   "group": 0,
+   "events": 25,
+   "n": 290,
+   "percent": 8.620689655172415,
+   "low": 5.65656440990518,
+   "high": 12.46275952677329
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge8",
+   "group": 1,
+   "events": 20,
+   "n": 389,
+   "percent": 5.141388174807198,
+   "low": 3.1684168017378647,
+   "high": 7.829005439699912
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge8",
+   "group": 2,
+   "events": 85,
+   "n": 348,
+   "percent": 24.42528735632184,
+   "low": 20.00204475950317,
+   "high": 29.28971783548744
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge8",
+   "group": 3,
+   "events": 8,
+   "n": 48,
+   "percent": 16.666666666666668,
+   "low": 7.481086039959312,
+   "high": 30.22224135298802
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group": 0,
+   "events": 5,
+   "n": 290,
+   "percent": 1.7241379310344829,
+   "low": 0.5621332724310472,
+   "high": 3.9774775034120977
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "events": 7,
+   "n": 389,
+   "percent": 1.7994858611825193,
+   "low": 0.726471177302786,
+   "high": 3.6723347252402903
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "events": 26,
+   "n": 348,
+   "percent": 7.471264367816092,
+   "low": 4.938274269240525,
+   "high": 10.755653474255393
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "events": 4,
+   "n": 48,
+   "percent": 8.333333333333334,
+   "low": 2.3173495136761004,
+   "high": 19.98280141993809
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge15",
+   "group": 0,
+   "events": 1,
+   "n": 290,
+   "percent": 0.3448275862068966,
+   "low": 0.0087298975375386,
+   "high": 1.9061809229567688
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge15",
+   "group": 1,
+   "events": 2,
+   "n": 389,
+   "percent": 0.5141388174807198,
+   "low": 0.0623253561198879,
+   "high": 1.8448155281962173
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge15",
+   "group": 2,
+   "events": 10,
+   "n": 348,
+   "percent": 2.8735632183908044,
+   "low": 1.3864071683102603,
+   "high": 5.220966816539444
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge15",
+   "group": 3,
+   "events": 4,
+   "n": 48,
+   "percent": 8.333333333333334,
+   "low": 2.3173495136761004,
+   "high": 19.98280141993809
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge8",
+   "group": 0,
+   "events": 31,
+   "n": 414,
+   "percent": 7.48792270531401,
+   "low": 5.144117715143837,
+   "high": 10.460325426495938
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge8",
+   "group": 1,
+   "events": 33,
+   "n": 340,
+   "percent": 9.705882352941176,
+   "low": 6.775600523635987,
+   "high": 13.36032534131232
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge8",
+   "group": 2,
+   "events": 66,
+   "n": 278,
+   "percent": 23.74100719424461,
+   "low": 18.86323854343096,
+   "high": 29.18808054032262
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge8",
+   "group": 3,
+   "events": 8,
+   "n": 43,
+   "percent": 18.6046511627907,
+   "low": 8.39123997755944,
+   "high": 33.401446724241346
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group": 0,
+   "events": 5,
+   "n": 414,
+   "percent": 1.207729468599034,
+   "low": 0.3932776740893379,
+   "high": 2.795799244627996
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "events": 10,
+   "n": 340,
+   "percent": 2.9411764705882355,
+   "low": 1.419233776183103,
+   "high": 5.3422830733931095
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "events": 23,
+   "n": 278,
+   "percent": 8.273381294964029,
+   "low": 5.316833502023311,
+   "high": 12.15553826157414
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "events": 4,
+   "n": 43,
+   "percent": 9.30232558139535,
+   "low": 2.593129026632345,
+   "high": 22.13534453813864
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge15",
+   "group": 0,
+   "events": 3,
+   "n": 414,
+   "percent": 0.7246376811594203,
+   "low": 0.1496877394984337,
+   "high": 2.102993132054732
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge15",
+   "group": 1,
+   "events": 1,
+   "n": 340,
+   "percent": 0.2941176470588235,
+   "low": 0.0074461368744922,
+   "high": 1.6277438708538507
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge15",
+   "group": 2,
+   "events": 9,
+   "n": 278,
+   "percent": 3.237410071942446,
+   "low": 1.490830548126696,
+   "high": 6.056447158486433
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge15",
+   "group": 3,
+   "events": 4,
+   "n": 43,
+   "percent": 9.30232558139535,
+   "low": 2.593129026632345,
+   "high": 22.13534453813864
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge8",
+   "group": 0,
+   "events": 28,
+   "n": 322,
+   "percent": 8.695652173913043,
+   "low": 5.855984727015083,
+   "high": 12.322334050584663
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge8",
+   "group": 1,
+   "events": 24,
+   "n": 368,
+   "percent": 6.521739130434782,
+   "low": 4.222949814839445,
+   "high": 9.548658773303837
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge8",
+   "group": 2,
+   "events": 78,
+   "n": 337,
+   "percent": 23.14540059347181,
+   "low": 18.747451571997644,
+   "high": 28.022325812001743
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge8",
+   "group": 3,
+   "events": 8,
+   "n": 48,
+   "percent": 16.666666666666668,
+   "low": 7.481086039959312,
+   "high": 30.22224135298802
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group": 0,
+   "events": 5,
+   "n": 322,
+   "percent": 1.5527950310559009,
+   "low": 0.5060609671329653,
+   "high": 3.5863110305854358
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "events": 8,
+   "n": 368,
+   "percent": 2.1739130434782608,
+   "low": 0.9431039308234012,
+   "high": 4.238386170790188
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "events": 25,
+   "n": 337,
+   "percent": 7.418397626112759,
+   "low": 4.858074174886471,
+   "high": 10.7564089142887
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "events": 4,
+   "n": 48,
+   "percent": 8.333333333333334,
+   "low": 2.3173495136761004,
+   "high": 19.98280141993809
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge15",
+   "group": 0,
+   "events": 1,
+   "n": 322,
+   "percent": 0.3105590062111801,
+   "low": 0.0078623641869916,
+   "high": 1.7180906037793071
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge15",
+   "group": 1,
+   "events": 2,
+   "n": 368,
+   "percent": 0.5434782608695652,
+   "low": 0.0658856384785126,
+   "high": 1.949343144127444
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge15",
+   "group": 2,
+   "events": 10,
+   "n": 337,
+   "percent": 2.967359050445104,
+   "low": 1.4319481292127467,
+   "high": 5.389242754458089
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge15",
+   "group": 3,
+   "events": 4,
+   "n": 48,
+   "percent": 8.333333333333334,
+   "low": 2.3173495136761004,
+   "high": 19.98280141993809
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge8",
+   "group": 0,
+   "events": 23,
+   "n": 332,
+   "percent": 6.927710843373494,
+   "low": 4.44194754638521,
+   "high": 10.213843575772596
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge8",
+   "group": 1,
+   "events": 28,
+   "n": 403,
+   "percent": 6.947890818858561,
+   "low": 4.666154058261431,
+   "high": 9.885301192023624
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge8",
+   "group": 2,
+   "events": 79,
+   "n": 297,
+   "percent": 26.5993265993266,
+   "low": 21.66157287836174,
+   "high": 32.01070859536822
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge8",
+   "group": 3,
+   "events": 8,
+   "n": 50,
+   "percent": 16.0,
+   "low": 7.170076718328619,
+   "high": 29.11263065951107
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group": 0,
+   "events": 3,
+   "n": 332,
+   "percent": 0.9036144578313252,
+   "low": 0.1867360943379513,
+   "high": 2.617895009224035
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "events": 9,
+   "n": 403,
+   "percent": 2.2332506203473947,
+   "low": 1.0261510867693957,
+   "high": 4.196946248415005
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "events": 26,
+   "n": 297,
+   "percent": 8.754208754208754,
+   "low": 5.798281934022158,
+   "high": 12.563747157661949
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "events": 4,
+   "n": 50,
+   "percent": 8.0,
+   "low": 2.222796365492976,
+   "high": 19.234278359596285
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge15",
+   "group": 0,
+   "events": 1,
+   "n": 332,
+   "percent": 0.3012048192771084,
+   "low": 0.0076255550181724,
+   "high": 1.6666968569359717
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge15",
+   "group": 1,
+   "events": 2,
+   "n": 403,
+   "percent": 0.4962779156327543,
+   "low": 0.0601581661658121,
+   "high": 1.7811431285657722
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge15",
+   "group": 2,
+   "events": 10,
+   "n": 297,
+   "percent": 3.367003367003367,
+   "low": 1.6261949737662338,
+   "high": 6.104716215737514
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge15",
+   "group": 3,
+   "events": 4,
+   "n": 50,
+   "percent": 8.0,
+   "low": 2.222796365492976,
+   "high": 19.234278359596285
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge8",
+   "group": 0,
+   "events": 25,
+   "n": 290,
+   "percent": 8.620689655172415,
+   "low": 5.65656440990518,
+   "high": 12.46275952677329
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge8",
+   "group": 1,
+   "events": 20,
+   "n": 389,
+   "percent": 5.141388174807198,
+   "low": 3.1684168017378647,
+   "high": 7.829005439699912
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge8",
+   "group": 2,
+   "events": 85,
+   "n": 348,
+   "percent": 24.42528735632184,
+   "low": 20.00204475950317,
+   "high": 29.28971783548744
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge8",
+   "group": 3,
+   "events": 8,
+   "n": 48,
+   "percent": 16.666666666666668,
+   "low": 7.481086039959312,
+   "high": 30.22224135298802
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group": 0,
+   "events": 5,
+   "n": 290,
+   "percent": 1.7241379310344829,
+   "low": 0.5621332724310472,
+   "high": 3.9774775034120977
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "events": 7,
+   "n": 389,
+   "percent": 1.7994858611825193,
+   "low": 0.726471177302786,
+   "high": 3.6723347252402903
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "events": 26,
+   "n": 348,
+   "percent": 7.471264367816092,
+   "low": 4.938274269240525,
+   "high": 10.755653474255393
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "events": 4,
+   "n": 48,
+   "percent": 8.333333333333334,
+   "low": 2.3173495136761004,
+   "high": 19.98280141993809
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge15",
+   "group": 0,
+   "events": 1,
+   "n": 290,
+   "percent": 0.3448275862068966,
+   "low": 0.0087298975375386,
+   "high": 1.9061809229567688
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge15",
+   "group": 1,
+   "events": 2,
+   "n": 389,
+   "percent": 0.5141388174807198,
+   "low": 0.0623253561198879,
+   "high": 1.8448155281962173
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge15",
+   "group": 2,
+   "events": 10,
+   "n": 348,
+   "percent": 2.8735632183908044,
+   "low": 1.3864071683102603,
+   "high": 5.220966816539444
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge15",
+   "group": 3,
+   "events": 4,
+   "n": 48,
+   "percent": 8.333333333333334,
+   "low": 2.3173495136761004,
+   "high": 19.98280141993809
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge8",
+   "group": 0,
+   "events": 30,
+   "n": 420,
+   "percent": 7.142857142857143,
+   "low": 4.870841188972435,
+   "high": 10.040058203073706
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge8",
+   "group": 1,
+   "events": 38,
+   "n": 364,
+   "percent": 10.43956043956044,
+   "low": 7.494181946262279,
+   "high": 14.046888310327308
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge8",
+   "group": 2,
+   "events": 60,
+   "n": 251,
+   "percent": 23.90438247011952,
+   "low": 18.765278401720405,
+   "high": 29.67110986385569
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge8",
+   "group": 3,
+   "events": 10,
+   "n": 47,
+   "percent": 21.27659574468085,
+   "low": 10.703247715478565,
+   "high": 35.66369877629925
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group": 0,
+   "events": 5,
+   "n": 420,
+   "percent": 1.1904761904761905,
+   "low": 0.3876434132341464,
+   "high": 2.756177212982563
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "events": 11,
+   "n": 364,
+   "percent": 3.021978021978022,
+   "low": 1.5180177998828837,
+   "high": 5.342728266045082
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "events": 20,
+   "n": 251,
+   "percent": 7.968127490039841,
+   "low": 4.934953653168464,
+   "high": 12.0379685772626
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "events": 6,
+   "n": 47,
+   "percent": 12.76595744680851,
+   "low": 4.8322215461621445,
+   "high": 25.74141767892446
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge15",
+   "group": 0,
+   "events": 3,
+   "n": 420,
+   "percent": 0.7142857142857143,
+   "low": 0.1475458122949992,
+   "high": 2.0731568335459363
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge15",
+   "group": 1,
+   "events": 1,
+   "n": 364,
+   "percent": 0.2747252747252747,
+   "low": 0.0069551998686839,
+   "high": 1.5210935706762865
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge15",
+   "group": 2,
+   "events": 8,
+   "n": 251,
+   "percent": 3.187250996015936,
+   "low": 1.3858775650958604,
+   "high": 6.183324170893631
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge15",
+   "group": 3,
+   "events": 5,
+   "n": 47,
+   "percent": 10.638297872340424,
+   "low": 3.545630080721555,
+   "high": 23.10476267509833
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge8",
+   "group": 0,
+   "events": 28,
+   "n": 322,
+   "percent": 8.695652173913043,
+   "low": 5.855984727015083,
+   "high": 12.322334050584663
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge8",
+   "group": 1,
+   "events": 24,
+   "n": 368,
+   "percent": 6.521739130434782,
+   "low": 4.222949814839445,
+   "high": 9.548658773303837
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge8",
+   "group": 2,
+   "events": 78,
+   "n": 337,
+   "percent": 23.14540059347181,
+   "low": 18.747451571997644,
+   "high": 28.022325812001743
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge8",
+   "group": 3,
+   "events": 8,
+   "n": 48,
+   "percent": 16.666666666666668,
+   "low": 7.481086039959312,
+   "high": 30.22224135298802
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group": 0,
+   "events": 5,
+   "n": 322,
+   "percent": 1.5527950310559009,
+   "low": 0.5060609671329653,
+   "high": 3.5863110305854358
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "events": 8,
+   "n": 368,
+   "percent": 2.1739130434782608,
+   "low": 0.9431039308234012,
+   "high": 4.238386170790188
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "events": 25,
+   "n": 337,
+   "percent": 7.418397626112759,
+   "low": 4.858074174886471,
+   "high": 10.7564089142887
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "events": 4,
+   "n": 48,
+   "percent": 8.333333333333334,
+   "low": 2.3173495136761004,
+   "high": 19.98280141993809
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge15",
+   "group": 0,
+   "events": 1,
+   "n": 322,
+   "percent": 0.3105590062111801,
+   "low": 0.0078623641869916,
+   "high": 1.7180906037793071
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge15",
+   "group": 1,
+   "events": 2,
+   "n": 368,
+   "percent": 0.5434782608695652,
+   "low": 0.0658856384785126,
+   "high": 1.949343144127444
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge15",
+   "group": 2,
+   "events": 10,
+   "n": 337,
+   "percent": 2.967359050445104,
+   "low": 1.4319481292127467,
+   "high": 5.389242754458089
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge15",
+   "group": 3,
+   "events": 4,
+   "n": 48,
+   "percent": 8.333333333333334,
+   "low": 2.3173495136761004,
+   "high": 19.98280141993809
+  }
+ ],
+ "liver_pairwise": [
+  {
+   "run": "common_A",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 1.0715615536883678,
+   "p": 0.0037628355324004,
+   "p_holm": 0.0263398487268029
+  },
+  {
+   "run": "common_A",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 1.3683709362861596,
+   "p": 1.479378790028467e-24,
+   "p_holm": 3.550509096068321e-23
+  },
+  {
+   "run": "common_A",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 1.3302171784259027,
+   "p": 1.5225505843320516e-05,
+   "p_holm": 0.0002436080934931
+  },
+  {
+   "run": "common_A",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 1.2769877116029025,
+   "p": 3.659125883058366e-15,
+   "p_holm": 6.952339177810896e-14
+  },
+  {
+   "run": "common_A",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 1.2413819568714737,
+   "p": 0.0010518058728029,
+   "p_holm": 0.0094662528552266
+  },
+  {
+   "run": "common_A",
+   "outcome": "log_lsm",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 0.97211738655908,
+   "p": 0.6812811909554168,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 1.1011917006075067,
+   "p": 0.2841936875794109,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 8.103527417817167,
+   "p": 7.261064979481556e-07,
+   "p_holm": 1.7426555950755734e-05
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 6.988041853512705,
+   "p": 0.0106779836527888,
+   "p_holm": 0.1601697547918325
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 7.002335717209661,
+   "p": 0.0003429925771469,
+   "p_holm": 0.0068598515429387
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 5.886850152905199,
+   "p": 0.0538946724057643,
+   "p_holm": 0.5389467240576439
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group1": 2,
+   "group2": 3,
+   "estimate": -1.1154855643044623,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_B",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 0.9958762905674328,
+   "p": 0.8899528041735331,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_B",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 1.2860659824750986,
+   "p": 1.0479533864427321e-17,
+   "p_holm": 2.2007021115297371e-16
+  },
+  {
+   "run": "common_B",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 1.3116774091555492,
+   "p": 4.68999301765263e-05,
+   "p_holm": 0.0006096990922948
+  },
+  {
+   "run": "common_B",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 1.2913913049805823,
+   "p": 1.765057235086264e-19,
+   "p_holm": 3.883125917189781e-18
+  },
+  {
+   "run": "common_B",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 1.3171087830680035,
+   "p": 3.6062901202998296e-05,
+   "p_holm": 0.0005048806168419
+  },
+  {
+   "run": "common_B",
+   "outcome": "log_lsm",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 1.0199145510646042,
+   "p": 0.7681814187445328,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 0.0753479301480366,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 5.74712643678161,
+   "p": 0.0006713442228308,
+   "p_holm": 0.012755540233786
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 6.609195402298851,
+   "p": 0.0263801869876798,
+   "p_holm": 0.3165622438521577
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 5.671778506633574,
+   "p": 0.0002407395299558,
+   "p_holm": 0.0052962696590294
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 6.533847472150814,
+   "p": 0.023752130181787,
+   "p_holm": 0.3087776923632314
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 0.8620689655172403,
+   "p": 0.7729192474814344,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_C",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 1.08908224359755,
+   "p": 0.0005532500514287,
+   "p_holm": 0.0055325005142873
+  },
+  {
+   "run": "common_C",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 1.3393986626235752,
+   "p": 4.6881430103310636e-23,
+   "p_holm": 1.0782728923761444e-21
+  },
+  {
+   "run": "common_C",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 1.353789642627893,
+   "p": 2.7163904025515936e-05,
+   "p_holm": 0.0004074585603827
+  },
+  {
+   "run": "common_C",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 1.2298416125114282,
+   "p": 7.383678181912675e-12,
+   "p_holm": 1.2552252909251548e-10
+  },
+  {
+   "run": "common_C",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 1.2430554722441702,
+   "p": 0.0025647254389371,
+   "p_holm": 0.0205178035114972
+  },
+  {
+   "run": "common_C",
+   "outcome": "log_lsm",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 1.0107443589469691,
+   "p": 0.8849232854766009,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 1.7334470019892017,
+   "p": 0.1162051398523185,
+   "p_holm": 0.9296411188185484
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 7.065651826364995,
+   "p": 4.846292021740237e-06,
+   "p_holm": 0.0001114647165
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 8.094596112796316,
+   "p": 0.0060737583266725,
+   "p_holm": 0.0971801332267604
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 5.332204824375793,
+   "p": 0.0038168885747743,
+   "p_holm": 0.0648871057711635
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 6.361149110807113,
+   "p": 0.0597322633734511,
+   "p_holm": 0.5389467240576439
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 1.02894428643132,
+   "p": 0.7700016906083036,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_D",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 1.0021275496618358,
+   "p": 0.9455619020553864,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_D",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 1.2657976630434218,
+   "p": 1.147272602511776e-15,
+   "p_holm": 2.294545205023552e-14
+  },
+  {
+   "run": "common_D",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 1.3068303154674106,
+   "p": 5.895562418092295e-05,
+   "p_holm": 0.000707467490171
+  },
+  {
+   "run": "common_D",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 1.263110333081413,
+   "p": 5.346033972910882e-15,
+   "p_holm": 9.622861151239589e-14
+  },
+  {
+   "run": "common_D",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 1.3040558718382662,
+   "p": 7.737907722975316e-05,
+   "p_holm": 0.0008511698495272
+  },
+  {
+   "run": "common_D",
+   "outcome": "log_lsm",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 1.0324164387579386,
+   "p": 0.6332584241615862,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 0.6211180124223602,
+   "p": 0.588674230775113,
+   "p_holm": 1.0
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 5.865602595056858,
+   "p": 0.000265363186901,
+   "p_holm": 0.0055726269249217
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 6.780538302277432,
+   "p": 0.0192951421649195,
+   "p_holm": 0.2701319903088741
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 5.244484582634498,
+   "p": 0.0010950915125625,
+   "p_holm": 0.0197116472261254
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 6.159420289855072,
+   "p": 0.0385442399266484,
+   "p_holm": 0.4239866391931327
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 0.9149357072205738,
+   "p": 0.7715500806006772,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_A",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 1.0559895435493276,
+   "p": 0.0255234853077663,
+   "p_holm": 0.1786643971543646
+  },
+  {
+   "run": "max_A",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 1.351278092436035,
+   "p": 2.901425703789607e-25,
+   "p_holm": 6.963421689095056e-24
+  },
+  {
+   "run": "max_A",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 1.3182562317520496,
+   "p": 2.1260949770369905e-05,
+   "p_holm": 0.0003189142465555
+  },
+  {
+   "run": "max_A",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 1.279632076558449,
+   "p": 1.652591528300565e-17,
+   "p_holm": 3.30518305660113e-16
+  },
+  {
+   "run": "max_A",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 1.2483610655094244,
+   "p": 0.0006506778287925,
+   "p_holm": 0.0058561004591331
+  },
+  {
+   "run": "max_A",
+   "outcome": "log_lsm",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 0.9755624982978486,
+   "p": 0.7113359995918916,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 1.329636162516069,
+   "p": 0.2420560103007145,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 7.850594296377429,
+   "p": 1.369178879550542e-06,
+   "p_holm": 3.286029310921301e-05
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 7.096385542168675,
+   "p": 0.0067928133899454,
+   "p_holm": 0.1086850142391271
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 6.52095813386136,
+   "p": 0.0001445416129466,
+   "p_holm": 0.0031799154848268
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 5.766749379652605,
+   "p": 0.0443532866486584,
+   "p_holm": 0.3991795798379261
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group1": 2,
+   "group2": 3,
+   "estimate": -0.7542087542087544,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_B",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 0.9958762905674328,
+   "p": 0.8899528041735331,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_B",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 1.2860659824750986,
+   "p": 1.0479533864427321e-17,
+   "p_holm": 2.2007021115297371e-16
+  },
+  {
+   "run": "max_B",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 1.3116774091555492,
+   "p": 4.68999301765263e-05,
+   "p_holm": 0.0005627991621183
+  },
+  {
+   "run": "max_B",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 1.2913913049805823,
+   "p": 1.765057235086264e-19,
+   "p_holm": 3.883125917189781e-18
+  },
+  {
+   "run": "max_B",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 1.3171087830680035,
+   "p": 3.6062901202998296e-05,
+   "p_holm": 0.0004688177156389
+  },
+  {
+   "run": "max_B",
+   "outcome": "log_lsm",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 1.0199145510646042,
+   "p": 0.7681814187445328,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 0.0753479301480366,
+   "p": 1.0,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 5.74712643678161,
+   "p": 0.0006713442228308,
+   "p_holm": 0.0120841960109551
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 6.609195402298851,
+   "p": 0.0263801869876798,
+   "p_holm": 0.2901820568644779
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 5.671778506633574,
+   "p": 0.0002407395299558,
+   "p_holm": 0.0050231425196758
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 6.533847472150814,
+   "p": 0.023752130181787,
+   "p_holm": 0.2850255621814443
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 0.8620689655172403,
+   "p": 0.7729192474814344,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_C",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 1.1065832233826511,
+   "p": 2.7480254290604345e-05,
+   "p_holm": 0.0003847235600684
+  },
+  {
+   "run": "max_C",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 1.3296106913835593,
+   "p": 8.607957295195585e-22,
+   "p_holm": 1.9798301778949844e-20
+  },
+  {
+   "run": "max_C",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 1.427999790875217,
+   "p": 9.646538498231336e-06,
+   "p_holm": 0.0001543446159717
+  },
+  {
+   "run": "max_C",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 1.2015460412630763,
+   "p": 9.768539435497076e-10,
+   "p_holm": 1.6606517040345032e-08
+  },
+  {
+   "run": "max_C",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 1.2904585581101125,
+   "p": 0.0015868765175541,
+   "p_holm": 0.0126950121404328
+  },
+  {
+   "run": "max_C",
+   "outcome": "log_lsm",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 1.073998426854763,
+   "p": 0.3839082581102838,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 1.831501831501832,
+   "p": 0.0801999080314768,
+   "p_holm": 0.6415992642518145
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 6.77765129956365,
+   "p": 1.8096915191152968e-05,
+   "p_holm": 0.0004162290493965
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 11.57548125633232,
+   "p": 0.0002391972628417,
+   "p_holm": 0.0050231425196758
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 4.946149468061818,
+   "p": 0.0079606680232155,
+   "p_holm": 0.1138046351790361
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 9.743979424830489,
+   "p": 0.0075869756786024,
+   "p_holm": 0.1138046351790361
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 4.797829956768669,
+   "p": 0.2686037443772502,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_D",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 1.0021275496618358,
+   "p": 0.9455619020553864,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_D",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 1.2657976630434218,
+   "p": 1.147272602511776e-15,
+   "p_holm": 2.1798179447723742e-14
+  },
+  {
+   "run": "max_D",
+   "outcome": "log_lsm",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 1.3068303154674106,
+   "p": 5.895562418092295e-05,
+   "p_holm": 0.0006485118659901
+  },
+  {
+   "run": "max_D",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 1.263110333081413,
+   "p": 5.346033972910882e-15,
+   "p_holm": 9.622861151239589e-14
+  },
+  {
+   "run": "max_D",
+   "outcome": "log_lsm",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 1.3040558718382662,
+   "p": 7.737907722975316e-05,
+   "p_holm": 0.0007737907722975
+  },
+  {
+   "run": "max_D",
+   "outcome": "log_lsm",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 1.0324164387579386,
+   "p": 0.6332584241615862,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 1,
+   "estimate": 0.6211180124223602,
+   "p": 0.588674230775113,
+   "p_holm": 1.0
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 2,
+   "estimate": 5.865602595056858,
+   "p": 0.000265363186901,
+   "p_holm": 0.0050419005511196
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group1": 0,
+   "group2": 3,
+   "estimate": 6.780538302277432,
+   "p": 0.0192951421649195,
+   "p_holm": 0.2508368481439545
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 2,
+   "estimate": 5.244484582634498,
+   "p": 0.0010950915125625,
+   "p_holm": 0.0186165557135628
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group1": 1,
+   "group2": 3,
+   "estimate": 6.159420289855072,
+   "p": 0.0385442399266484,
+   "p_holm": 0.3854423992664843
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group1": 2,
+   "group2": 3,
+   "estimate": 0.9149357072205738,
+   "p": 0.7715500806006772,
+   "p_holm": 1.0
+  }
+ ],
+ "liver_adjusted_effects": [
+  {
+   "run": "common_A",
+   "outcome": "log_lsm",
+   "group": 1,
+   "estimate": 1.0715615536883678,
+   "low": 1.0226140967699326,
+   "high": 1.1228518822202005
+  },
+  {
+   "run": "common_A",
+   "outcome": "log_lsm",
+   "group": 2,
+   "estimate": 1.3683709362861596,
+   "low": 1.2885595600192217,
+   "high": 1.4531257051437576
+  },
+  {
+   "run": "common_A",
+   "outcome": "log_lsm",
+   "group": 3,
+   "estimate": 1.3302171784259027,
+   "low": 1.1688792807356678,
+   "high": 1.5138241997631254
+  },
+  {
+   "run": "common_A",
+   "outcome": "ALT",
+   "group": 1,
+   "estimate": 1.1764754141561584,
+   "low": 1.09423728711672,
+   "high": 1.2648942020253655
+  },
+  {
+   "run": "common_A",
+   "outcome": "ALT",
+   "group": 2,
+   "estimate": 1.2532432723828806,
+   "low": 1.1646741351023722,
+   "high": 1.348547763220394
+  },
+  {
+   "run": "common_A",
+   "outcome": "ALT",
+   "group": 3,
+   "estimate": 1.3357242963830185,
+   "low": 1.1515702302828532,
+   "high": 1.549327473939368
+  },
+  {
+   "run": "common_A",
+   "outcome": "AST",
+   "group": 1,
+   "estimate": 1.0199307881950903,
+   "low": 0.9688794634444928,
+   "high": 1.073672063406115
+  },
+  {
+   "run": "common_A",
+   "outcome": "AST",
+   "group": 2,
+   "estimate": 1.0317795877245446,
+   "low": 0.9751515922116548,
+   "high": 1.0916960256718409
+  },
+  {
+   "run": "common_A",
+   "outcome": "AST",
+   "group": 3,
+   "estimate": 1.060771314797233,
+   "low": 0.9543358111853932,
+   "high": 1.179077395093222
+  },
+  {
+   "run": "common_A",
+   "outcome": "platelets",
+   "group": 1,
+   "estimate": 10.20928502848385,
+   "low": 1.4064001584401744,
+   "high": 19.012169898527524
+  },
+  {
+   "run": "common_A",
+   "outcome": "platelets",
+   "group": 2,
+   "estimate": 20.24334250618115,
+   "low": 10.41285798418522,
+   "high": 30.07382702817708
+  },
+  {
+   "run": "common_A",
+   "outcome": "platelets",
+   "group": 3,
+   "estimate": 13.618974630944937,
+   "low": -5.488690124803226,
+   "high": 32.726639386693094
+  },
+  {
+   "run": "common_A",
+   "outcome": "albumin",
+   "group": 1,
+   "estimate": 0.222228352166892,
+   "low": -0.2019451451825173,
+   "high": 0.6464018495163014
+  },
+  {
+   "run": "common_A",
+   "outcome": "albumin",
+   "group": 2,
+   "estimate": -1.28816860303638,
+   "low": -1.7343998664587248,
+   "high": -0.841937339614035
+  },
+  {
+   "run": "common_A",
+   "outcome": "albumin",
+   "group": 3,
+   "estimate": -0.830779299952766,
+   "low": -1.7348266090290982,
+   "high": 0.0732680091235661
+  },
+  {
+   "run": "common_A",
+   "outcome": "GGT",
+   "group": 1,
+   "estimate": 1.2372643631936202,
+   "low": 1.1287206940653294,
+   "high": 1.3562461576878928
+  },
+  {
+   "run": "common_A",
+   "outcome": "GGT",
+   "group": 2,
+   "estimate": 1.3141164370049754,
+   "low": 1.1994118284234163,
+   "high": 1.439790711649561
+  },
+  {
+   "run": "common_A",
+   "outcome": "GGT",
+   "group": 3,
+   "estimate": 1.961698219998368,
+   "low": 1.5486629131297054,
+   "high": 2.484891885586506
+  },
+  {
+   "run": "common_A",
+   "outcome": "FIB4",
+   "group": 1,
+   "estimate": 0.9127024536607856,
+   "low": 0.8635339422190957,
+   "high": 0.9646705568720582
+  },
+  {
+   "run": "common_A",
+   "outcome": "FIB4",
+   "group": 2,
+   "estimate": 0.8808198782442545,
+   "low": 0.8313442646178341,
+   "high": 0.9332399234953233
+  },
+  {
+   "run": "common_A",
+   "outcome": "FIB4",
+   "group": 3,
+   "estimate": 0.8842157261424093,
+   "low": 0.7918609642343262,
+   "high": 0.987341825990286
+  },
+  {
+   "run": "common_A",
+   "outcome": "bilirubin",
+   "group": 1,
+   "estimate": 0.9801549791006806,
+   "low": 0.9177829361070948,
+   "high": 1.0467657931523715
+  },
+  {
+   "run": "common_A",
+   "outcome": "bilirubin",
+   "group": 2,
+   "estimate": 0.9392944606364356,
+   "low": 0.8784919312692449,
+   "high": 1.0043052786012308
+  },
+  {
+   "run": "common_A",
+   "outcome": "bilirubin",
+   "group": 3,
+   "estimate": 0.9588785298708844,
+   "low": 0.8457510398993416,
+   "high": 1.0871379302788422
+  },
+  {
+   "run": "common_A",
+   "outcome": "ALP",
+   "group": 1,
+   "estimate": 1.1101126011596485,
+   "low": 1.0664451453831,
+   "high": 1.1555680970452005
+  },
+  {
+   "run": "common_A",
+   "outcome": "ALP",
+   "group": 2,
+   "estimate": 1.0813468102477914,
+   "low": 1.036088435984456,
+   "high": 1.1285821590335905
+  },
+  {
+   "run": "common_A",
+   "outcome": "ALP",
+   "group": 3,
+   "estimate": 1.2065322187776637,
+   "low": 1.102460454036332,
+   "high": 1.3204283107107064
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "estimate": 1.901799084557379,
+   "low": 0.6749382685908675,
+   "high": 5.612784429680258
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "estimate": 7.366612254836209,
+   "low": 3.230276205310689,
+   "high": 19.37737303369753
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "estimate": 7.56028470962945,
+   "low": 1.992481464053525,
+   "high": 26.48486865149294
+  },
+  {
+   "run": "common_B",
+   "outcome": "log_lsm",
+   "group": 1,
+   "estimate": 0.9958762905674328,
+   "low": 0.9392566518020088,
+   "high": 1.055909036376365
+  },
+  {
+   "run": "common_B",
+   "outcome": "log_lsm",
+   "group": 2,
+   "estimate": 1.2860659824750986,
+   "low": 1.21414472111716,
+   "high": 1.3622475826092564
+  },
+  {
+   "run": "common_B",
+   "outcome": "log_lsm",
+   "group": 3,
+   "estimate": 1.3116774091555492,
+   "low": 1.1510485731894948,
+   "high": 1.4947220002381012
+  },
+  {
+   "run": "common_B",
+   "outcome": "ALT",
+   "group": 1,
+   "estimate": 1.0217972855709354,
+   "low": 0.9384194248252836,
+   "high": 1.1125832065917842
+  },
+  {
+   "run": "common_B",
+   "outcome": "ALT",
+   "group": 2,
+   "estimate": 1.2499777887268482,
+   "low": 1.1563268624603231,
+   "high": 1.351213504619307
+  },
+  {
+   "run": "common_B",
+   "outcome": "ALT",
+   "group": 3,
+   "estimate": 1.302867633503716,
+   "low": 1.1188238143415603,
+   "high": 1.5171862170546926
+  },
+  {
+   "run": "common_B",
+   "outcome": "AST",
+   "group": 1,
+   "estimate": 0.9409301267640224,
+   "low": 0.8808193860452999,
+   "high": 1.0051430718699312
+  },
+  {
+   "run": "common_B",
+   "outcome": "AST",
+   "group": 2,
+   "estimate": 1.0029726074649916,
+   "low": 0.9450425834251353,
+   "high": 1.0644536753880725
+  },
+  {
+   "run": "common_B",
+   "outcome": "AST",
+   "group": 3,
+   "estimate": 1.0241543930096604,
+   "low": 0.9179700635773852,
+   "high": 1.14262137986656
+  },
+  {
+   "run": "common_B",
+   "outcome": "platelets",
+   "group": 1,
+   "estimate": 4.982423608024677,
+   "low": -5.378010043370965,
+   "high": 15.34285725942032
+  },
+  {
+   "run": "common_B",
+   "outcome": "platelets",
+   "group": 2,
+   "estimate": 20.425173375793875,
+   "low": 10.632356865569,
+   "high": 30.21798988601875
+  },
+  {
+   "run": "common_B",
+   "outcome": "platelets",
+   "group": 3,
+   "estimate": 14.110603315438103,
+   "low": -5.408666718701028,
+   "high": 33.62987334957724
+  },
+  {
+   "run": "common_B",
+   "outcome": "albumin",
+   "group": 1,
+   "estimate": 0.3973712141907173,
+   "low": -0.1110270551763197,
+   "high": 0.9057694835577546
+  },
+  {
+   "run": "common_B",
+   "outcome": "albumin",
+   "group": 2,
+   "estimate": -0.8296043607061934,
+   "low": -1.2860984642555484,
+   "high": -0.3731102571568384
+  },
+  {
+   "run": "common_B",
+   "outcome": "albumin",
+   "group": 3,
+   "estimate": -0.7372189727079912,
+   "low": -1.6632251897549717,
+   "high": 0.188787244338989
+  },
+  {
+   "run": "common_B",
+   "outcome": "GGT",
+   "group": 1,
+   "estimate": 1.0217010225440264,
+   "low": 0.914589933419812,
+   "high": 1.1413562967660111
+  },
+  {
+   "run": "common_B",
+   "outcome": "GGT",
+   "group": 2,
+   "estimate": 1.3079554128314883,
+   "low": 1.1811308592820662,
+   "high": 1.4483978202000778
+  },
+  {
+   "run": "common_B",
+   "outcome": "GGT",
+   "group": 3,
+   "estimate": 1.8888265045752477,
+   "low": 1.4855186944570569,
+   "high": 2.4016295302765576
+  },
+  {
+   "run": "common_B",
+   "outcome": "FIB4",
+   "group": 1,
+   "estimate": 0.911179695319979,
+   "low": 0.8543547530319674,
+   "high": 0.971784184751114
+  },
+  {
+   "run": "common_B",
+   "outcome": "FIB4",
+   "group": 2,
+   "estimate": 0.8459031326189045,
+   "low": 0.798252178896768,
+   "high": 0.8963985676348688
+  },
+  {
+   "run": "common_B",
+   "outcome": "FIB4",
+   "group": 3,
+   "estimate": 0.8591552451527614,
+   "low": 0.7668894320412986,
+   "high": 0.9625217201242524
+  },
+  {
+   "run": "common_B",
+   "outcome": "bilirubin",
+   "group": 1,
+   "estimate": 1.0399385445177969,
+   "low": 0.9640799295093582,
+   "high": 1.1217660935273062
+  },
+  {
+   "run": "common_B",
+   "outcome": "bilirubin",
+   "group": 2,
+   "estimate": 0.9681291092591012,
+   "low": 0.9033508469891146,
+   "high": 1.0375525470737894
+  },
+  {
+   "run": "common_B",
+   "outcome": "bilirubin",
+   "group": 3,
+   "estimate": 0.9831109132046496,
+   "low": 0.8639770180331421,
+   "high": 1.1186721955432908
+  },
+  {
+   "run": "common_B",
+   "outcome": "ALP",
+   "group": 1,
+   "estimate": 1.02935478126772,
+   "low": 0.9800050782647016,
+   "high": 1.0811895664815352
+  },
+  {
+   "run": "common_B",
+   "outcome": "ALP",
+   "group": 2,
+   "estimate": 1.0730082639127267,
+   "low": 1.0240832322632056,
+   "high": 1.1242706629231185
+  },
+  {
+   "run": "common_B",
+   "outcome": "ALP",
+   "group": 3,
+   "estimate": 1.1830257778507878,
+   "low": 1.0773230868244137,
+   "high": 1.2990995999026294
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "estimate": 1.1850238011907652,
+   "low": 0.3644583132079531,
+   "high": 4.068908973549634
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "estimate": 4.597218985080935,
+   "low": 1.90833950433588,
+   "high": 13.21895975515836
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "estimate": 6.167971318106889,
+   "low": 1.561485049286993,
+   "high": 23.31565234147434
+  },
+  {
+   "run": "common_C",
+   "outcome": "log_lsm",
+   "group": 1,
+   "estimate": 1.08908224359755,
+   "low": 1.0375952471441612,
+   "high": 1.1431241002539785
+  },
+  {
+   "run": "common_C",
+   "outcome": "log_lsm",
+   "group": 2,
+   "estimate": 1.3393986626235752,
+   "low": 1.264021647037877,
+   "high": 1.4192706126844237
+  },
+  {
+   "run": "common_C",
+   "outcome": "log_lsm",
+   "group": 3,
+   "estimate": 1.353789642627893,
+   "low": 1.1751779132559317,
+   "high": 1.5595480274206115
+  },
+  {
+   "run": "common_C",
+   "outcome": "ALT",
+   "group": 1,
+   "estimate": 1.1995156377778065,
+   "low": 1.117317546553398,
+   "high": 1.2877608247645416
+  },
+  {
+   "run": "common_C",
+   "outcome": "ALT",
+   "group": 2,
+   "estimate": 1.20003209122343,
+   "low": 1.112177532513482,
+   "high": 1.2948265702792572
+  },
+  {
+   "run": "common_C",
+   "outcome": "ALT",
+   "group": 3,
+   "estimate": 1.2981504716761108,
+   "low": 1.1052221483173992,
+   "high": 1.5247564932339306
+  },
+  {
+   "run": "common_C",
+   "outcome": "AST",
+   "group": 1,
+   "estimate": 1.0264178459446918,
+   "low": 0.9752113344341335,
+   "high": 1.0803131149875875
+  },
+  {
+   "run": "common_C",
+   "outcome": "AST",
+   "group": 2,
+   "estimate": 1.021405425975229,
+   "low": 0.9656496145247568,
+   "high": 1.0803805319438586
+  },
+  {
+   "run": "common_C",
+   "outcome": "AST",
+   "group": 3,
+   "estimate": 1.064922675355113,
+   "low": 0.948385409930768,
+   "high": 1.1957799989439712
+  },
+  {
+   "run": "common_C",
+   "outcome": "platelets",
+   "group": 1,
+   "estimate": 9.351187472410958,
+   "low": 0.7273792136330979,
+   "high": 17.97499573118882
+  },
+  {
+   "run": "common_C",
+   "outcome": "platelets",
+   "group": 2,
+   "estimate": 24.223111262202547,
+   "low": 14.30983528405727,
+   "high": 34.13638724034782
+  },
+  {
+   "run": "common_C",
+   "outcome": "platelets",
+   "group": 3,
+   "estimate": 13.071678032206218,
+   "low": -7.4467338120059985,
+   "high": 33.59008987641843
+  },
+  {
+   "run": "common_C",
+   "outcome": "albumin",
+   "group": 1,
+   "estimate": 0.0555924852732286,
+   "low": -0.3669684396508108,
+   "high": 0.4781534101972681
+  },
+  {
+   "run": "common_C",
+   "outcome": "albumin",
+   "group": 2,
+   "estimate": -1.6376399023699295,
+   "low": -2.0808432343249894,
+   "high": -1.1944365704148694
+  },
+  {
+   "run": "common_C",
+   "outcome": "albumin",
+   "group": 3,
+   "estimate": -1.0194761697059782,
+   "low": -2.0034925025425427,
+   "high": -0.0354598368694135
+  },
+  {
+   "run": "common_C",
+   "outcome": "GGT",
+   "group": 1,
+   "estimate": 1.2462949275960071,
+   "low": 1.1349825652714711,
+   "high": 1.368524146606624
+  },
+  {
+   "run": "common_C",
+   "outcome": "GGT",
+   "group": 2,
+   "estimate": 1.3408970327983138,
+   "low": 1.224105892309335,
+   "high": 1.468831139416623
+  },
+  {
+   "run": "common_C",
+   "outcome": "GGT",
+   "group": 3,
+   "estimate": 1.890300458171964,
+   "low": 1.4931556878739471,
+   "high": 2.39307652322106
+  },
+  {
+   "run": "common_C",
+   "outcome": "FIB4",
+   "group": 1,
+   "estimate": 0.9149846375169532,
+   "low": 0.8657488424447943,
+   "high": 0.9670205096987068
+  },
+  {
+   "run": "common_C",
+   "outcome": "FIB4",
+   "group": 2,
+   "estimate": 0.8806733861885274,
+   "low": 0.8309133557333411,
+   "high": 0.9334133430269114
+  },
+  {
+   "run": "common_C",
+   "outcome": "FIB4",
+   "group": 3,
+   "estimate": 0.90943373728671,
+   "low": 0.808366223412493,
+   "high": 1.023137407973113
+  },
+  {
+   "run": "common_C",
+   "outcome": "bilirubin",
+   "group": 1,
+   "estimate": 0.9714028581296452,
+   "low": 0.908369120318134,
+   "high": 1.0388106461082285
+  },
+  {
+   "run": "common_C",
+   "outcome": "bilirubin",
+   "group": 2,
+   "estimate": 0.9300782418096278,
+   "low": 0.8719507756818745,
+   "high": 0.9920806999812736
+  },
+  {
+   "run": "common_C",
+   "outcome": "bilirubin",
+   "group": 3,
+   "estimate": 0.9523790912756136,
+   "low": 0.8291905662022447,
+   "high": 1.0938690941133238
+  },
+  {
+   "run": "common_C",
+   "outcome": "ALP",
+   "group": 1,
+   "estimate": 1.0870975723466385,
+   "low": 1.0434785607415156,
+   "high": 1.1325399258439568
+  },
+  {
+   "run": "common_C",
+   "outcome": "ALP",
+   "group": 2,
+   "estimate": 1.1266630589536997,
+   "low": 1.0818017121232584,
+   "high": 1.173384765605065
+  },
+  {
+   "run": "common_C",
+   "outcome": "ALP",
+   "group": 3,
+   "estimate": 1.204288729803442,
+   "low": 1.092962858965062,
+   "high": 1.3269539150716456
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "estimate": 2.417382698213055,
+   "low": 0.8751823860747573,
+   "high": 7.45781656741221
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "estimate": 7.397274534282818,
+   "low": 3.0712833945373013,
+   "high": 21.251523827283112
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "estimate": 9.701310695908548,
+   "low": 2.458469168259472,
+   "high": 36.61663715280293
+  },
+  {
+   "run": "common_D",
+   "outcome": "log_lsm",
+   "group": 1,
+   "estimate": 1.0021275496618358,
+   "low": 0.9428201025356482,
+   "high": 1.065165690772131
+  },
+  {
+   "run": "common_D",
+   "outcome": "log_lsm",
+   "group": 2,
+   "estimate": 1.2657976630434218,
+   "low": 1.1948592381441503,
+   "high": 1.3409476803767988
+  },
+  {
+   "run": "common_D",
+   "outcome": "log_lsm",
+   "group": 3,
+   "estimate": 1.3068303154674106,
+   "low": 1.1468672856866238,
+   "high": 1.4891047070038248
+  },
+  {
+   "run": "common_D",
+   "outcome": "ALT",
+   "group": 1,
+   "estimate": 1.059945638426369,
+   "low": 0.974096274773094,
+   "high": 1.1533611055855724
+  },
+  {
+   "run": "common_D",
+   "outcome": "ALT",
+   "group": 2,
+   "estimate": 1.2282936836296512,
+   "low": 1.137083398500168,
+   "high": 1.3268203328221175
+  },
+  {
+   "run": "common_D",
+   "outcome": "ALT",
+   "group": 3,
+   "estimate": 1.3053598739903869,
+   "low": 1.1215138298684386,
+   "high": 1.5193431906444568
+  },
+  {
+   "run": "common_D",
+   "outcome": "AST",
+   "group": 1,
+   "estimate": 0.9791714024798168,
+   "low": 0.9177994377875336,
+   "high": 1.0446472246110086
+  },
+  {
+   "run": "common_D",
+   "outcome": "AST",
+   "group": 2,
+   "estimate": 1.0194429656824802,
+   "low": 0.9620012922413844,
+   "high": 1.080314515854849
+  },
+  {
+   "run": "common_D",
+   "outcome": "AST",
+   "group": 3,
+   "estimate": 1.0404585165395992,
+   "low": 0.9330344056895576,
+   "high": 1.160250809657682
+  },
+  {
+   "run": "common_D",
+   "outcome": "platelets",
+   "group": 1,
+   "estimate": -9.217767458864117,
+   "low": -19.53533704293384,
+   "high": 1.0998021252056116
+  },
+  {
+   "run": "common_D",
+   "outcome": "platelets",
+   "group": 2,
+   "estimate": 17.259431082596105,
+   "low": 6.953884757236995,
+   "high": 27.56497740795521
+  },
+  {
+   "run": "common_D",
+   "outcome": "platelets",
+   "group": 3,
+   "estimate": 6.718563443784925,
+   "low": -13.57820662078244,
+   "high": 27.01533350835229
+  },
+  {
+   "run": "common_D",
+   "outcome": "albumin",
+   "group": 1,
+   "estimate": 0.6470350883964788,
+   "low": 0.1381055273548367,
+   "high": 1.155964649438121
+  },
+  {
+   "run": "common_D",
+   "outcome": "albumin",
+   "group": 2,
+   "estimate": -1.000846506896215,
+   "low": -1.4482474247479913,
+   "high": -0.553445589044438
+  },
+  {
+   "run": "common_D",
+   "outcome": "albumin",
+   "group": 3,
+   "estimate": -0.6688510470736879,
+   "low": -1.5916323632192788,
+   "high": 0.2539302690719029
+  },
+  {
+   "run": "common_D",
+   "outcome": "GGT",
+   "group": 1,
+   "estimate": 1.051483769120076,
+   "low": 0.942673104287238,
+   "high": 1.172854207566394
+  },
+  {
+   "run": "common_D",
+   "outcome": "GGT",
+   "group": 2,
+   "estimate": 1.3191308099077996,
+   "low": 1.1936430630742765,
+   "high": 1.4578110889919584
+  },
+  {
+   "run": "common_D",
+   "outcome": "GGT",
+   "group": 3,
+   "estimate": 1.9453862167822744,
+   "low": 1.5384334366911527,
+   "high": 2.459987830598751
+  },
+  {
+   "run": "common_D",
+   "outcome": "FIB4",
+   "group": 1,
+   "estimate": 0.9714235677245344,
+   "low": 0.9116807923694532,
+   "high": 1.0350813089722846
+  },
+  {
+   "run": "common_D",
+   "outcome": "FIB4",
+   "group": 2,
+   "estimate": 0.883927959039799,
+   "low": 0.8342385796730314,
+   "high": 0.9365769646837668
+  },
+  {
+   "run": "common_D",
+   "outcome": "FIB4",
+   "group": 3,
+   "estimate": 0.8971986449186978,
+   "low": 0.8003101312206244,
+   "high": 1.0058168415489417
+  },
+  {
+   "run": "common_D",
+   "outcome": "bilirubin",
+   "group": 1,
+   "estimate": 1.0465425244739073,
+   "low": 0.9677302205826858,
+   "high": 1.1317733312831242
+  },
+  {
+   "run": "common_D",
+   "outcome": "bilirubin",
+   "group": 2,
+   "estimate": 0.936896622433434,
+   "low": 0.8764092263755733,
+   "high": 1.001558695082721
+  },
+  {
+   "run": "common_D",
+   "outcome": "bilirubin",
+   "group": 3,
+   "estimate": 0.957972919004682,
+   "low": 0.8405916368182165,
+   "high": 1.0917454722962137
+  },
+  {
+   "run": "common_D",
+   "outcome": "ALP",
+   "group": 1,
+   "estimate": 1.0131521489819912,
+   "low": 0.9653734618712904,
+   "high": 1.0632955198468914
+  },
+  {
+   "run": "common_D",
+   "outcome": "ALP",
+   "group": 2,
+   "estimate": 1.0954326063820403,
+   "low": 1.045506045343265,
+   "high": 1.1477433348852333
+  },
+  {
+   "run": "common_D",
+   "outcome": "ALP",
+   "group": 3,
+   "estimate": 1.18512101531959,
+   "low": 1.0797249614562938,
+   "high": 1.3008051782537116
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "estimate": 1.828617402038807,
+   "low": 0.5743667344166913,
+   "high": 6.254827617461272
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "estimate": 5.694279129931877,
+   "low": 2.319020462101125,
+   "high": 16.630700032314632
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "estimate": 7.902167630212072,
+   "low": 1.9552069687759608,
+   "high": 30.793270475314543
+  },
+  {
+   "run": "max_A",
+   "outcome": "log_lsm",
+   "group": 1,
+   "estimate": 1.0559895435493276,
+   "low": 1.0066917929838024,
+   "high": 1.1077014075781382
+  },
+  {
+   "run": "max_A",
+   "outcome": "log_lsm",
+   "group": 2,
+   "estimate": 1.351278092436035,
+   "low": 1.2766424047748044,
+   "high": 1.4302771678805872
+  },
+  {
+   "run": "max_A",
+   "outcome": "log_lsm",
+   "group": 3,
+   "estimate": 1.3182562317520496,
+   "low": 1.1605814575293951,
+   "high": 1.497352453185388
+  },
+  {
+   "run": "max_A",
+   "outcome": "ALT",
+   "group": 1,
+   "estimate": 1.1385045693182454,
+   "low": 1.0580729457238625,
+   "high": 1.2250503706734088
+  },
+  {
+   "run": "max_A",
+   "outcome": "ALT",
+   "group": 2,
+   "estimate": 1.31554030646201,
+   "low": 1.2206494855174204,
+   "high": 1.417807747809402
+  },
+  {
+   "run": "max_A",
+   "outcome": "ALT",
+   "group": 3,
+   "estimate": 1.3690081268289216,
+   "low": 1.1837409329317456,
+   "high": 1.5832714736677085
+  },
+  {
+   "run": "max_A",
+   "outcome": "AST",
+   "group": 1,
+   "estimate": 0.988318695725098,
+   "low": 0.936236045656338,
+   "high": 1.0432986946523748
+  },
+  {
+   "run": "max_A",
+   "outcome": "AST",
+   "group": 2,
+   "estimate": 1.0310721133189678,
+   "low": 0.9731636001880352,
+   "high": 1.0924264971055513
+  },
+  {
+   "run": "max_A",
+   "outcome": "AST",
+   "group": 3,
+   "estimate": 1.0505856576868926,
+   "low": 0.9465345660227512,
+   "high": 1.1660749261119652
+  },
+  {
+   "run": "max_A",
+   "outcome": "platelets",
+   "group": 1,
+   "estimate": 8.37596012407675,
+   "low": -0.6498146750838352,
+   "high": 17.401734923237335
+  },
+  {
+   "run": "max_A",
+   "outcome": "platelets",
+   "group": 2,
+   "estimate": 19.820633249736417,
+   "low": 10.180866407687816,
+   "high": 29.46040009178502
+  },
+  {
+   "run": "max_A",
+   "outcome": "platelets",
+   "group": 3,
+   "estimate": 17.84182112414291,
+   "low": -1.4073721925092355,
+   "high": 37.09101444079506
+  },
+  {
+   "run": "max_A",
+   "outcome": "albumin",
+   "group": 1,
+   "estimate": 0.0054584588706231,
+   "low": -0.4392057590101432,
+   "high": 0.4501226767513895
+  },
+  {
+   "run": "max_A",
+   "outcome": "albumin",
+   "group": 2,
+   "estimate": -1.1237514487081055,
+   "low": -1.5806180838260202,
+   "high": -0.6668848135901907
+  },
+  {
+   "run": "max_A",
+   "outcome": "albumin",
+   "group": 3,
+   "estimate": -0.9182620080214832,
+   "low": -1.811179155430276,
+   "high": -0.0253448606126903
+  },
+  {
+   "run": "max_A",
+   "outcome": "GGT",
+   "group": 1,
+   "estimate": 1.158746670752001,
+   "low": 1.0553539922420494,
+   "high": 1.272268695479474
+  },
+  {
+   "run": "max_A",
+   "outcome": "GGT",
+   "group": 2,
+   "estimate": 1.3765859268568506,
+   "low": 1.2487405308991884,
+   "high": 1.5175200669235889
+  },
+  {
+   "run": "max_A",
+   "outcome": "GGT",
+   "group": 3,
+   "estimate": 1.923664154762301,
+   "low": 1.5205844521120937,
+   "high": 2.4335930669140944
+  },
+  {
+   "run": "max_A",
+   "outcome": "FIB4",
+   "group": 1,
+   "estimate": 0.909416450849588,
+   "low": 0.8577098143686545,
+   "high": 0.9642401978163556
+  },
+  {
+   "run": "max_A",
+   "outcome": "FIB4",
+   "group": 2,
+   "estimate": 0.8590298522350296,
+   "low": 0.8090510864412025,
+   "high": 0.9120960337336692
+  },
+  {
+   "run": "max_A",
+   "outcome": "FIB4",
+   "group": 3,
+   "estimate": 0.8515400640618487,
+   "low": 0.7623999363621039,
+   "high": 0.9511024937416304
+  },
+  {
+   "run": "max_A",
+   "outcome": "bilirubin",
+   "group": 1,
+   "estimate": 1.0031850935663904,
+   "low": 0.9396710593025542,
+   "high": 1.0709921541063172
+  },
+  {
+   "run": "max_A",
+   "outcome": "bilirubin",
+   "group": 2,
+   "estimate": 0.955510128884566,
+   "low": 0.8929930299270687,
+   "high": 1.022403955913928
+  },
+  {
+   "run": "max_A",
+   "outcome": "bilirubin",
+   "group": 3,
+   "estimate": 0.9708693267346566,
+   "low": 0.8525810088984369,
+   "high": 1.1055691362537616
+  },
+  {
+   "run": "max_A",
+   "outcome": "ALP",
+   "group": 1,
+   "estimate": 1.088624605590718,
+   "low": 1.0445429266647677,
+   "high": 1.1345666143962023
+  },
+  {
+   "run": "max_A",
+   "outcome": "ALP",
+   "group": 2,
+   "estimate": 1.0959646071234377,
+   "low": 1.0494354180509535,
+   "high": 1.1445567772984306
+  },
+  {
+   "run": "max_A",
+   "outcome": "ALP",
+   "group": 3,
+   "estimate": 1.2218664000009305,
+   "low": 1.1169457707348986,
+   "high": 1.3366427794152766
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "estimate": 2.382100838188835,
+   "low": 0.7430973699309918,
+   "high": 9.649323887091192
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "estimate": 9.420716734971258,
+   "low": 3.451933549054524,
+   "high": 35.37848813592545
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "estimate": 9.82763669337686,
+   "low": 2.2887398446825973,
+   "high": 45.81792667303751
+  },
+  {
+   "run": "max_B",
+   "outcome": "log_lsm",
+   "group": 1,
+   "estimate": 0.9958762905674328,
+   "low": 0.9392566518020088,
+   "high": 1.055909036376365
+  },
+  {
+   "run": "max_B",
+   "outcome": "log_lsm",
+   "group": 2,
+   "estimate": 1.2860659824750986,
+   "low": 1.21414472111716,
+   "high": 1.3622475826092564
+  },
+  {
+   "run": "max_B",
+   "outcome": "log_lsm",
+   "group": 3,
+   "estimate": 1.3116774091555492,
+   "low": 1.1510485731894948,
+   "high": 1.4947220002381012
+  },
+  {
+   "run": "max_B",
+   "outcome": "ALT",
+   "group": 1,
+   "estimate": 1.0217972855709354,
+   "low": 0.9384194248252836,
+   "high": 1.1125832065917842
+  },
+  {
+   "run": "max_B",
+   "outcome": "ALT",
+   "group": 2,
+   "estimate": 1.2499777887268482,
+   "low": 1.1563268624603231,
+   "high": 1.351213504619307
+  },
+  {
+   "run": "max_B",
+   "outcome": "ALT",
+   "group": 3,
+   "estimate": 1.302867633503716,
+   "low": 1.1188238143415603,
+   "high": 1.5171862170546926
+  },
+  {
+   "run": "max_B",
+   "outcome": "AST",
+   "group": 1,
+   "estimate": 0.9409301267640224,
+   "low": 0.8808193860452999,
+   "high": 1.0051430718699312
+  },
+  {
+   "run": "max_B",
+   "outcome": "AST",
+   "group": 2,
+   "estimate": 1.0029726074649916,
+   "low": 0.9450425834251353,
+   "high": 1.0644536753880725
+  },
+  {
+   "run": "max_B",
+   "outcome": "AST",
+   "group": 3,
+   "estimate": 1.0241543930096604,
+   "low": 0.9179700635773852,
+   "high": 1.14262137986656
+  },
+  {
+   "run": "max_B",
+   "outcome": "platelets",
+   "group": 1,
+   "estimate": 4.982423608024677,
+   "low": -5.378010043370965,
+   "high": 15.34285725942032
+  },
+  {
+   "run": "max_B",
+   "outcome": "platelets",
+   "group": 2,
+   "estimate": 20.425173375793875,
+   "low": 10.632356865569,
+   "high": 30.21798988601875
+  },
+  {
+   "run": "max_B",
+   "outcome": "platelets",
+   "group": 3,
+   "estimate": 14.110603315438103,
+   "low": -5.408666718701028,
+   "high": 33.62987334957724
+  },
+  {
+   "run": "max_B",
+   "outcome": "albumin",
+   "group": 1,
+   "estimate": 0.3973712141907173,
+   "low": -0.1110270551763197,
+   "high": 0.9057694835577546
+  },
+  {
+   "run": "max_B",
+   "outcome": "albumin",
+   "group": 2,
+   "estimate": -0.8296043607061934,
+   "low": -1.2860984642555484,
+   "high": -0.3731102571568384
+  },
+  {
+   "run": "max_B",
+   "outcome": "albumin",
+   "group": 3,
+   "estimate": -0.7372189727079912,
+   "low": -1.6632251897549717,
+   "high": 0.188787244338989
+  },
+  {
+   "run": "max_B",
+   "outcome": "GGT",
+   "group": 1,
+   "estimate": 1.0217010225440264,
+   "low": 0.914589933419812,
+   "high": 1.1413562967660111
+  },
+  {
+   "run": "max_B",
+   "outcome": "GGT",
+   "group": 2,
+   "estimate": 1.3079554128314883,
+   "low": 1.1811308592820662,
+   "high": 1.4483978202000778
+  },
+  {
+   "run": "max_B",
+   "outcome": "GGT",
+   "group": 3,
+   "estimate": 1.8888265045752477,
+   "low": 1.4855186944570569,
+   "high": 2.4016295302765576
+  },
+  {
+   "run": "max_B",
+   "outcome": "FIB4",
+   "group": 1,
+   "estimate": 0.911179695319979,
+   "low": 0.8543547530319674,
+   "high": 0.971784184751114
+  },
+  {
+   "run": "max_B",
+   "outcome": "FIB4",
+   "group": 2,
+   "estimate": 0.8459031326189045,
+   "low": 0.798252178896768,
+   "high": 0.8963985676348688
+  },
+  {
+   "run": "max_B",
+   "outcome": "FIB4",
+   "group": 3,
+   "estimate": 0.8591552451527614,
+   "low": 0.7668894320412986,
+   "high": 0.9625217201242524
+  },
+  {
+   "run": "max_B",
+   "outcome": "bilirubin",
+   "group": 1,
+   "estimate": 1.0399385445177969,
+   "low": 0.9640799295093582,
+   "high": 1.1217660935273062
+  },
+  {
+   "run": "max_B",
+   "outcome": "bilirubin",
+   "group": 2,
+   "estimate": 0.9681291092591012,
+   "low": 0.9033508469891146,
+   "high": 1.0375525470737894
+  },
+  {
+   "run": "max_B",
+   "outcome": "bilirubin",
+   "group": 3,
+   "estimate": 0.9831109132046496,
+   "low": 0.8639770180331421,
+   "high": 1.1186721955432908
+  },
+  {
+   "run": "max_B",
+   "outcome": "ALP",
+   "group": 1,
+   "estimate": 1.02935478126772,
+   "low": 0.9800050782647016,
+   "high": 1.0811895664815352
+  },
+  {
+   "run": "max_B",
+   "outcome": "ALP",
+   "group": 2,
+   "estimate": 1.0730082639127267,
+   "low": 1.0240832322632056,
+   "high": 1.1242706629231185
+  },
+  {
+   "run": "max_B",
+   "outcome": "ALP",
+   "group": 3,
+   "estimate": 1.1830257778507878,
+   "low": 1.0773230868244137,
+   "high": 1.2990995999026294
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "estimate": 1.1850238011907652,
+   "low": 0.3644583132079531,
+   "high": 4.068908973549634
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "estimate": 4.597218985080935,
+   "low": 1.90833950433588,
+   "high": 13.21895975515836
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "estimate": 6.167971318106889,
+   "low": 1.561485049286993,
+   "high": 23.31565234147434
+  },
+  {
+   "run": "max_C",
+   "outcome": "log_lsm",
+   "group": 1,
+   "estimate": 1.1065832233826511,
+   "low": 1.055422274899133,
+   "high": 1.1602241675152882
+  },
+  {
+   "run": "max_C",
+   "outcome": "log_lsm",
+   "group": 2,
+   "estimate": 1.3296106913835593,
+   "low": 1.2544243264265904,
+   "high": 1.409303497547345
+  },
+  {
+   "run": "max_C",
+   "outcome": "log_lsm",
+   "group": 3,
+   "estimate": 1.427999790875217,
+   "low": 1.219533263705699,
+   "high": 1.6721015026218782
+  },
+  {
+   "run": "max_C",
+   "outcome": "ALT",
+   "group": 1,
+   "estimate": 1.2053764172896493,
+   "low": 1.1245439124633811,
+   "high": 1.2920191832929804
+  },
+  {
+   "run": "max_C",
+   "outcome": "ALT",
+   "group": 2,
+   "estimate": 1.186894557204846,
+   "low": 1.0969872687535307,
+   "high": 1.2841705004682198
+  },
+  {
+   "run": "max_C",
+   "outcome": "ALT",
+   "group": 3,
+   "estimate": 1.3247382982939295,
+   "low": 1.1336997213231046,
+   "high": 1.5479685898824884
+  },
+  {
+   "run": "max_C",
+   "outcome": "AST",
+   "group": 1,
+   "estimate": 1.0277760265939315,
+   "low": 0.9776684263278392,
+   "high": 1.080451748665754
+  },
+  {
+   "run": "max_C",
+   "outcome": "AST",
+   "group": 2,
+   "estimate": 1.017245806915083,
+   "low": 0.9595790924308372,
+   "high": 1.078378051219266
+  },
+  {
+   "run": "max_C",
+   "outcome": "AST",
+   "group": 3,
+   "estimate": 1.076819484511481,
+   "low": 0.9640403837989971,
+   "high": 1.202792146169403
+  },
+  {
+   "run": "max_C",
+   "outcome": "platelets",
+   "group": 1,
+   "estimate": 10.028712153075029,
+   "low": 1.659104666704545,
+   "high": 18.39831963944551
+  },
+  {
+   "run": "max_C",
+   "outcome": "platelets",
+   "group": 2,
+   "estimate": 25.315692189236945,
+   "low": 14.92091996624662,
+   "high": 35.71046441222727
+  },
+  {
+   "run": "max_C",
+   "outcome": "platelets",
+   "group": 3,
+   "estimate": 11.482451031174906,
+   "low": -8.194394392397035,
+   "high": 31.159296454746844
+  },
+  {
+   "run": "max_C",
+   "outcome": "albumin",
+   "group": 1,
+   "estimate": 0.0237032253010235,
+   "low": -0.390428062893098,
+   "high": 0.437834513495145
+  },
+  {
+   "run": "max_C",
+   "outcome": "albumin",
+   "group": 2,
+   "estimate": -1.7528862181003555,
+   "low": -2.2028094613939064,
+   "high": -1.3029629748068046
+  },
+  {
+   "run": "max_C",
+   "outcome": "albumin",
+   "group": 3,
+   "estimate": -1.174848148868311,
+   "low": -2.0957946049160068,
+   "high": -0.2539016928206148
+  },
+  {
+   "run": "max_C",
+   "outcome": "GGT",
+   "group": 1,
+   "estimate": 1.2668088632425212,
+   "low": 1.1562902714133352,
+   "high": 1.3878908572224289
+  },
+  {
+   "run": "max_C",
+   "outcome": "GGT",
+   "group": 2,
+   "estimate": 1.3303539550700074,
+   "low": 1.2122350619669724,
+   "high": 1.4599822272906926
+  },
+  {
+   "run": "max_C",
+   "outcome": "GGT",
+   "group": 3,
+   "estimate": 1.9169737142263,
+   "low": 1.5170266408360875,
+   "high": 2.4223623515334367
+  },
+  {
+   "run": "max_C",
+   "outcome": "FIB4",
+   "group": 1,
+   "estimate": 0.9113138730150356,
+   "low": 0.8632736795823719,
+   "high": 0.9620274482959268
+  },
+  {
+   "run": "max_C",
+   "outcome": "FIB4",
+   "group": 2,
+   "estimate": 0.8815071153611378,
+   "low": 0.8301143713101258,
+   "high": 0.9360816066898464
+  },
+  {
+   "run": "max_C",
+   "outcome": "FIB4",
+   "group": 3,
+   "estimate": 0.9013722659579634,
+   "low": 0.8034580313490793,
+   "high": 1.0112189188948413
+  },
+  {
+   "run": "max_C",
+   "outcome": "bilirubin",
+   "group": 1,
+   "estimate": 0.9779575274648332,
+   "low": 0.9164313316449726,
+   "high": 1.04361439040764
+  },
+  {
+   "run": "max_C",
+   "outcome": "bilirubin",
+   "group": 2,
+   "estimate": 0.9313290307787604,
+   "low": 0.870355617200647,
+   "high": 0.9965739824384288
+  },
+  {
+   "run": "max_C",
+   "outcome": "bilirubin",
+   "group": 3,
+   "estimate": 0.9506728481204134,
+   "low": 0.8317609523999288,
+   "high": 1.0865848673776433
+  },
+  {
+   "run": "max_C",
+   "outcome": "ALP",
+   "group": 1,
+   "estimate": 1.0900189624893937,
+   "low": 1.047410761222623,
+   "high": 1.1343604463253352
+  },
+  {
+   "run": "max_C",
+   "outcome": "ALP",
+   "group": 2,
+   "estimate": 1.1369240840616543,
+   "low": 1.0900963221934572,
+   "high": 1.1857634473240957
+  },
+  {
+   "run": "max_C",
+   "outcome": "ALP",
+   "group": 3,
+   "estimate": 1.2058625566015508,
+   "low": 1.0986062711623543,
+   "high": 1.323590210235326
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "estimate": 2.5021052327461133,
+   "low": 0.9256120967687428,
+   "high": 7.634270528681076
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "estimate": 7.556718174697657,
+   "low": 3.061368840950072,
+   "high": 22.06414156339682
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "estimate": 14.288350015636592,
+   "low": 4.209482161725854,
+   "high": 50.44879875591988
+  },
+  {
+   "run": "max_D",
+   "outcome": "log_lsm",
+   "group": 1,
+   "estimate": 1.0021275496618358,
+   "low": 0.9428201025356482,
+   "high": 1.065165690772131
+  },
+  {
+   "run": "max_D",
+   "outcome": "log_lsm",
+   "group": 2,
+   "estimate": 1.2657976630434218,
+   "low": 1.1948592381441503,
+   "high": 1.3409476803767988
+  },
+  {
+   "run": "max_D",
+   "outcome": "log_lsm",
+   "group": 3,
+   "estimate": 1.3068303154674106,
+   "low": 1.1468672856866238,
+   "high": 1.4891047070038248
+  },
+  {
+   "run": "max_D",
+   "outcome": "ALT",
+   "group": 1,
+   "estimate": 1.059945638426369,
+   "low": 0.974096274773094,
+   "high": 1.1533611055855724
+  },
+  {
+   "run": "max_D",
+   "outcome": "ALT",
+   "group": 2,
+   "estimate": 1.2282936836296512,
+   "low": 1.137083398500168,
+   "high": 1.3268203328221175
+  },
+  {
+   "run": "max_D",
+   "outcome": "ALT",
+   "group": 3,
+   "estimate": 1.3053598739903869,
+   "low": 1.1215138298684386,
+   "high": 1.5193431906444568
+  },
+  {
+   "run": "max_D",
+   "outcome": "AST",
+   "group": 1,
+   "estimate": 0.9791714024798168,
+   "low": 0.9177994377875336,
+   "high": 1.0446472246110086
+  },
+  {
+   "run": "max_D",
+   "outcome": "AST",
+   "group": 2,
+   "estimate": 1.0194429656824802,
+   "low": 0.9620012922413844,
+   "high": 1.080314515854849
+  },
+  {
+   "run": "max_D",
+   "outcome": "AST",
+   "group": 3,
+   "estimate": 1.0404585165395992,
+   "low": 0.9330344056895576,
+   "high": 1.160250809657682
+  },
+  {
+   "run": "max_D",
+   "outcome": "platelets",
+   "group": 1,
+   "estimate": -9.217767458864117,
+   "low": -19.53533704293384,
+   "high": 1.0998021252056116
+  },
+  {
+   "run": "max_D",
+   "outcome": "platelets",
+   "group": 2,
+   "estimate": 17.259431082596105,
+   "low": 6.953884757236995,
+   "high": 27.56497740795521
+  },
+  {
+   "run": "max_D",
+   "outcome": "platelets",
+   "group": 3,
+   "estimate": 6.718563443784925,
+   "low": -13.57820662078244,
+   "high": 27.01533350835229
+  },
+  {
+   "run": "max_D",
+   "outcome": "albumin",
+   "group": 1,
+   "estimate": 0.6470350883964788,
+   "low": 0.1381055273548367,
+   "high": 1.155964649438121
+  },
+  {
+   "run": "max_D",
+   "outcome": "albumin",
+   "group": 2,
+   "estimate": -1.000846506896215,
+   "low": -1.4482474247479913,
+   "high": -0.553445589044438
+  },
+  {
+   "run": "max_D",
+   "outcome": "albumin",
+   "group": 3,
+   "estimate": -0.6688510470736879,
+   "low": -1.5916323632192788,
+   "high": 0.2539302690719029
+  },
+  {
+   "run": "max_D",
+   "outcome": "GGT",
+   "group": 1,
+   "estimate": 1.051483769120076,
+   "low": 0.942673104287238,
+   "high": 1.172854207566394
+  },
+  {
+   "run": "max_D",
+   "outcome": "GGT",
+   "group": 2,
+   "estimate": 1.3191308099077996,
+   "low": 1.1936430630742765,
+   "high": 1.4578110889919584
+  },
+  {
+   "run": "max_D",
+   "outcome": "GGT",
+   "group": 3,
+   "estimate": 1.9453862167822744,
+   "low": 1.5384334366911527,
+   "high": 2.459987830598751
+  },
+  {
+   "run": "max_D",
+   "outcome": "FIB4",
+   "group": 1,
+   "estimate": 0.9714235677245344,
+   "low": 0.9116807923694532,
+   "high": 1.0350813089722846
+  },
+  {
+   "run": "max_D",
+   "outcome": "FIB4",
+   "group": 2,
+   "estimate": 0.883927959039799,
+   "low": 0.8342385796730314,
+   "high": 0.9365769646837668
+  },
+  {
+   "run": "max_D",
+   "outcome": "FIB4",
+   "group": 3,
+   "estimate": 0.8971986449186978,
+   "low": 0.8003101312206244,
+   "high": 1.0058168415489417
+  },
+  {
+   "run": "max_D",
+   "outcome": "bilirubin",
+   "group": 1,
+   "estimate": 1.0465425244739073,
+   "low": 0.9677302205826858,
+   "high": 1.1317733312831242
+  },
+  {
+   "run": "max_D",
+   "outcome": "bilirubin",
+   "group": 2,
+   "estimate": 0.936896622433434,
+   "low": 0.8764092263755733,
+   "high": 1.001558695082721
+  },
+  {
+   "run": "max_D",
+   "outcome": "bilirubin",
+   "group": 3,
+   "estimate": 0.957972919004682,
+   "low": 0.8405916368182165,
+   "high": 1.0917454722962137
+  },
+  {
+   "run": "max_D",
+   "outcome": "ALP",
+   "group": 1,
+   "estimate": 1.0131521489819912,
+   "low": 0.9653734618712904,
+   "high": 1.0632955198468914
+  },
+  {
+   "run": "max_D",
+   "outcome": "ALP",
+   "group": 2,
+   "estimate": 1.0954326063820403,
+   "low": 1.045506045343265,
+   "high": 1.1477433348852333
+  },
+  {
+   "run": "max_D",
+   "outcome": "ALP",
+   "group": 3,
+   "estimate": 1.18512101531959,
+   "low": 1.0797249614562938,
+   "high": 1.3008051782537116
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group": 1,
+   "estimate": 1.828617402038807,
+   "low": 0.5743667344166913,
+   "high": 6.254827617461272
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group": 2,
+   "estimate": 5.694279129931877,
+   "low": 2.319020462101125,
+   "high": 16.630700032314632
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "group": 3,
+   "estimate": 7.902167630212072,
+   "low": 1.9552069687759608,
+   "high": 30.793270475314543
+  }
+ ],
+ "firth_convergence": [
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "successful_null_bootstrap": 999,
+   "failed": 0,
+   "observed_lr": 30.02150493909221,
+   "p": 0.001
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "successful_null_bootstrap": 999,
+   "failed": 0,
+   "observed_lr": 21.517697710453604,
+   "p": 0.001
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "successful_null_bootstrap": 999,
+   "failed": 0,
+   "observed_lr": 26.965362363514032,
+   "p": 0.001
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "successful_null_bootstrap": 999,
+   "failed": 0,
+   "observed_lr": 22.098116897428497,
+   "p": 0.001
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "successful_null_bootstrap": 999,
+   "failed": 0,
+   "observed_lr": 30.45255171890949,
+   "p": 0.001
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "successful_null_bootstrap": 999,
+   "failed": 0,
+   "observed_lr": 30.117313226814588,
+   "p": 0.001
+  }
+ ],
+ "method_sensitivity": [
+  {
+   "run": "common_A",
+   "method": "standard_kmeans",
+   "k": 4,
+   "silhouette": 0.1835763541888122,
+   "ari": 1.0,
+   "smallest_n": 48
+  },
+  {
+   "run": "common_A",
+   "method": "standard_kmeans",
+   "k": 3,
+   "silhouette": 0.1576500455920002,
+   "ari": 0.4794469570821454,
+   "smallest_n": 291
+  },
+  {
+   "run": "common_A",
+   "method": "standard_kmeans",
+   "k": 5,
+   "silhouette": 0.1683726786505457,
+   "ari": 0.5447694849598983,
+   "smallest_n": 51
+  },
+  {
+   "run": "common_A",
+   "method": "ward",
+   "k": 4,
+   "silhouette": 0.1170715937750376,
+   "ari": 0.3009007680977183,
+   "smallest_n": 128
+  },
+  {
+   "run": "common_A",
+   "method": "robust_kmeans",
+   "k": 4,
+   "silhouette": 0.1572455798724024,
+   "ari": 0.5371309243102153,
+   "smallest_n": 28
+  },
+  {
+   "run": "common_A",
+   "method": "no_log",
+   "k": 4,
+   "silhouette": 0.1624114013791001,
+   "ari": 0.3336694703131165,
+   "smallest_n": 75
+  },
+  {
+   "run": "common_A",
+   "method": "natural_log",
+   "k": 4,
+   "silhouette": 0.1785988938730337,
+   "ari": 0.7982900780929952,
+   "smallest_n": 51
+  },
+  {
+   "run": "common_B",
+   "method": "standard_kmeans",
+   "k": 4,
+   "silhouette": 0.1514535866427059,
+   "ari": 1.0,
+   "smallest_n": 48
+  },
+  {
+   "run": "common_B",
+   "method": "standard_kmeans",
+   "k": 3,
+   "silhouette": 0.1372943699972762,
+   "ari": 0.722978342551103,
+   "smallest_n": 331
+  },
+  {
+   "run": "common_B",
+   "method": "standard_kmeans",
+   "k": 5,
+   "silhouette": 0.1485682709385734,
+   "ari": 0.5859297317001834,
+   "smallest_n": 45
+  },
+  {
+   "run": "common_B",
+   "method": "ward",
+   "k": 4,
+   "silhouette": 0.1116069370323927,
+   "ari": 0.4356244884784978,
+   "smallest_n": 48
+  },
+  {
+   "run": "common_B",
+   "method": "robust_kmeans",
+   "k": 4,
+   "silhouette": 0.1310359838835717,
+   "ari": 0.4850024482118912,
+   "smallest_n": 49
+  },
+  {
+   "run": "common_B",
+   "method": "no_log",
+   "k": 4,
+   "silhouette": 0.1474812394075608,
+   "ari": 0.6705394206328512,
+   "smallest_n": 72
+  },
+  {
+   "run": "common_B",
+   "method": "natural_log",
+   "k": 4,
+   "silhouette": 0.1518937587460767,
+   "ari": 0.9091540555015656,
+   "smallest_n": 50
+  },
+  {
+   "run": "common_C",
+   "method": "standard_kmeans",
+   "k": 4,
+   "silhouette": 0.1631975247827015,
+   "ari": 1.0,
+   "smallest_n": 43
+  },
+  {
+   "run": "common_C",
+   "method": "standard_kmeans",
+   "k": 3,
+   "silhouette": 0.1396116936106314,
+   "ari": 0.7541683789743506,
+   "smallest_n": 318
+  },
+  {
+   "run": "common_C",
+   "method": "standard_kmeans",
+   "k": 5,
+   "silhouette": 0.1596702621339528,
+   "ari": 0.6695600075610432,
+   "smallest_n": 36
+  },
+  {
+   "run": "common_C",
+   "method": "ward",
+   "k": 4,
+   "silhouette": 0.1240161633670072,
+   "ari": 0.5051064424132501,
+   "smallest_n": 29
+  },
+  {
+   "run": "common_C",
+   "method": "robust_kmeans",
+   "k": 4,
+   "silhouette": 0.1486082649114751,
+   "ari": 0.662013900639046,
+   "smallest_n": 52
+  },
+  {
+   "run": "common_C",
+   "method": "no_log",
+   "k": 4,
+   "silhouette": 0.1652777691488209,
+   "ari": 0.3837792724591621,
+   "smallest_n": 15
+  },
+  {
+   "run": "common_C",
+   "method": "natural_log",
+   "k": 4,
+   "silhouette": 0.1556180724270316,
+   "ari": 0.7734927450504646,
+   "smallest_n": 45
+  },
+  {
+   "run": "common_D",
+   "method": "standard_kmeans",
+   "k": 4,
+   "silhouette": 0.1368684801304711,
+   "ari": 1.0,
+   "smallest_n": 48
+  },
+  {
+   "run": "common_D",
+   "method": "standard_kmeans",
+   "k": 3,
+   "silhouette": 0.1233510670213558,
+   "ari": 0.8402403112095792,
+   "smallest_n": 329
+  },
+  {
+   "run": "common_D",
+   "method": "standard_kmeans",
+   "k": 5,
+   "silhouette": 0.1323925702538396,
+   "ari": 0.5109669971999478,
+   "smallest_n": 47
+  },
+  {
+   "run": "common_D",
+   "method": "ward",
+   "k": 4,
+   "silhouette": 0.1082623375140705,
+   "ari": 0.3397832217528628,
+   "smallest_n": 29
+  },
+  {
+   "run": "common_D",
+   "method": "robust_kmeans",
+   "k": 4,
+   "silhouette": 0.1258866361059683,
+   "ari": 0.6965109617671157,
+   "smallest_n": 49
+  },
+  {
+   "run": "common_D",
+   "method": "no_log",
+   "k": 4,
+   "silhouette": 0.131177844511128,
+   "ari": 0.6579907134393852,
+   "smallest_n": 71
+  },
+  {
+   "run": "common_D",
+   "method": "natural_log",
+   "k": 4,
+   "silhouette": 0.1351223021100783,
+   "ari": 0.8738016008898604,
+   "smallest_n": 50
+  },
+  {
+   "run": "max_A",
+   "method": "standard_kmeans",
+   "k": 4,
+   "silhouette": 0.172962170883729,
+   "ari": 1.0,
+   "smallest_n": 50
+  },
+  {
+   "run": "max_A",
+   "method": "standard_kmeans",
+   "k": 3,
+   "silhouette": 0.1584735683429274,
+   "ari": 0.7826630174899437,
+   "smallest_n": 293
+  },
+  {
+   "run": "max_A",
+   "method": "standard_kmeans",
+   "k": 5,
+   "silhouette": 0.1674765187712331,
+   "ari": 0.4240414864452352,
+   "smallest_n": 51
+  },
+  {
+   "run": "max_A",
+   "method": "ward",
+   "k": 4,
+   "silhouette": 0.1488533548708421,
+   "ari": 0.3565315935375969,
+   "smallest_n": 55
+  },
+  {
+   "run": "max_A",
+   "method": "robust_kmeans",
+   "k": 4,
+   "silhouette": 0.159940813460187,
+   "ari": 0.4161695726972012,
+   "smallest_n": 28
+  },
+  {
+   "run": "max_A",
+   "method": "no_log",
+   "k": 4,
+   "silhouette": 0.1630101538338298,
+   "ari": 0.4874697562922066,
+   "smallest_n": 73
+  },
+  {
+   "run": "max_A",
+   "method": "natural_log",
+   "k": 4,
+   "silhouette": 0.1794813699711845,
+   "ari": 0.6914006191848192,
+   "smallest_n": 51
+  },
+  {
+   "run": "max_B",
+   "method": "standard_kmeans",
+   "k": 4,
+   "silhouette": 0.1514535866427059,
+   "ari": 1.0,
+   "smallest_n": 48
+  },
+  {
+   "run": "max_B",
+   "method": "standard_kmeans",
+   "k": 3,
+   "silhouette": 0.1372943699972762,
+   "ari": 0.722978342551103,
+   "smallest_n": 331
+  },
+  {
+   "run": "max_B",
+   "method": "standard_kmeans",
+   "k": 5,
+   "silhouette": 0.1485682709385734,
+   "ari": 0.5859297317001834,
+   "smallest_n": 45
+  },
+  {
+   "run": "max_B",
+   "method": "ward",
+   "k": 4,
+   "silhouette": 0.1116069370323927,
+   "ari": 0.4356244884784978,
+   "smallest_n": 48
+  },
+  {
+   "run": "max_B",
+   "method": "robust_kmeans",
+   "k": 4,
+   "silhouette": 0.1310359838835717,
+   "ari": 0.4850024482118912,
+   "smallest_n": 49
+  },
+  {
+   "run": "max_B",
+   "method": "no_log",
+   "k": 4,
+   "silhouette": 0.1474812394075608,
+   "ari": 0.6705394206328512,
+   "smallest_n": 72
+  },
+  {
+   "run": "max_B",
+   "method": "natural_log",
+   "k": 4,
+   "silhouette": 0.1518937587460767,
+   "ari": 0.9091540555015656,
+   "smallest_n": 50
+  },
+  {
+   "run": "max_C",
+   "method": "standard_kmeans",
+   "k": 4,
+   "silhouette": 0.1683917795905731,
+   "ari": 1.0,
+   "smallest_n": 47
+  },
+  {
+   "run": "max_C",
+   "method": "standard_kmeans",
+   "k": 3,
+   "silhouette": 0.1381693839561914,
+   "ari": 0.5908044365184641,
+   "smallest_n": 324
+  },
+  {
+   "run": "max_C",
+   "method": "standard_kmeans",
+   "k": 5,
+   "silhouette": 0.1594964489759127,
+   "ari": 0.6041226542696779,
+   "smallest_n": 36
+  },
+  {
+   "run": "max_C",
+   "method": "ward",
+   "k": 4,
+   "silhouette": 0.1189095296611545,
+   "ari": 0.4507413033627977,
+   "smallest_n": 147
+  },
+  {
+   "run": "max_C",
+   "method": "robust_kmeans",
+   "k": 4,
+   "silhouette": 0.1484055008092249,
+   "ari": 0.6078862960562806,
+   "smallest_n": 50
+  },
+  {
+   "run": "max_C",
+   "method": "no_log",
+   "k": 4,
+   "silhouette": 0.1699473107762096,
+   "ari": 0.3711392071227782,
+   "smallest_n": 15
+  },
+  {
+   "run": "max_C",
+   "method": "natural_log",
+   "k": 4,
+   "silhouette": 0.1552381440061185,
+   "ari": 0.6810023624925162,
+   "smallest_n": 49
+  },
+  {
+   "run": "max_D",
+   "method": "standard_kmeans",
+   "k": 4,
+   "silhouette": 0.1368684801304711,
+   "ari": 1.0,
+   "smallest_n": 48
+  },
+  {
+   "run": "max_D",
+   "method": "standard_kmeans",
+   "k": 3,
+   "silhouette": 0.1233510670213558,
+   "ari": 0.8402403112095792,
+   "smallest_n": 329
+  },
+  {
+   "run": "max_D",
+   "method": "standard_kmeans",
+   "k": 5,
+   "silhouette": 0.1323925702538396,
+   "ari": 0.5109669971999478,
+   "smallest_n": 47
+  },
+  {
+   "run": "max_D",
+   "method": "ward",
+   "k": 4,
+   "silhouette": 0.1082623375140705,
+   "ari": 0.3397832217528628,
+   "smallest_n": 29
+  },
+  {
+   "run": "max_D",
+   "method": "robust_kmeans",
+   "k": 4,
+   "silhouette": 0.1258866361059683,
+   "ari": 0.6965109617671157,
+   "smallest_n": 49
+  },
+  {
+   "run": "max_D",
+   "method": "no_log",
+   "k": 4,
+   "silhouette": 0.131177844511128,
+   "ari": 0.6579907134393852,
+   "smallest_n": 71
+  },
+  {
+   "run": "max_D",
+   "method": "natural_log",
+   "k": 4,
+   "silhouette": 0.1351223021100783,
+   "ari": 0.8738016008898604,
+   "smallest_n": 50
+  }
+ ],
+ "split_half_summary": [
+  {
+   "run": "common_A",
+   "prediction_strength_median": 0.4793725531312862,
+   "ari_mean_median": 0.4919430086296139,
+   "jaccard_min_median": 0.5053653973145498
+  },
+  {
+   "run": "common_B",
+   "prediction_strength_median": 0.4949108553373956,
+   "ari_mean_median": 0.526330910033797,
+   "jaccard_min_median": 0.5342447916666666
+  },
+  {
+   "run": "common_C",
+   "prediction_strength_median": 0.4427113880742913,
+   "ari_mean_median": 0.5751688656818532,
+   "jaccard_min_median": 0.5167601683029452
+  },
+  {
+   "run": "common_D",
+   "prediction_strength_median": 0.3992253217796696,
+   "ari_mean_median": 0.365745236153127,
+   "jaccard_min_median": 0.3021985396757221
+  },
+  {
+   "run": "max_A",
+   "prediction_strength_median": 0.4617277290715481,
+   "ari_mean_median": 0.5025193145579836,
+   "jaccard_min_median": 0.4902244199315329
+  },
+  {
+   "run": "max_B",
+   "prediction_strength_median": 0.4949108553373956,
+   "ari_mean_median": 0.526330910033797,
+   "jaccard_min_median": 0.5342447916666666
+  },
+  {
+   "run": "max_C",
+   "prediction_strength_median": 0.4056471578530402,
+   "ari_mean_median": 0.5676783858227501,
+   "jaccard_min_median": 0.4760307998012916
+  },
+  {
+   "run": "max_D",
+   "prediction_strength_median": 0.3992253217796696,
+   "ari_mean_median": 0.365745236153127,
+   "jaccard_min_median": 0.3021985396757221
+  }
+ ],
+ "stability_summary": [
+  {
+   "run": "common_A",
+   "type": "initialization",
+   "group": 0,
+   "ari_median": 0.5990373274821145,
+   "jaccard_median": 0.7331838565022422
+  },
+  {
+   "run": "common_A",
+   "type": "initialization",
+   "group": 1,
+   "ari_median": 0.5990373274821145,
+   "jaccard_median": 0.6312698239090014
+  },
+  {
+   "run": "common_A",
+   "type": "initialization",
+   "group": 2,
+   "ari_median": 0.5990373274821145,
+   "jaccard_median": 0.8250825082508251
+  },
+  {
+   "run": "common_A",
+   "type": "initialization",
+   "group": 3,
+   "ari_median": 0.5990373274821145,
+   "jaccard_median": 0.96
+  },
+  {
+   "run": "common_A",
+   "type": "subsample80",
+   "group": 0,
+   "ari_median": 0.776198538683905,
+   "jaccard_median": 0.868095238095238
+  },
+  {
+   "run": "common_A",
+   "type": "subsample80",
+   "group": 1,
+   "ari_median": 0.776198538683905,
+   "jaccard_median": 0.7984407998630111
+  },
+  {
+   "run": "common_A",
+   "type": "subsample80",
+   "group": 2,
+   "ari_median": 0.776198538683905,
+   "jaccard_median": 0.8686796138818662
+  },
+  {
+   "run": "common_A",
+   "type": "subsample80",
+   "group": 3,
+   "ari_median": 0.776198538683905,
+   "jaccard_median": 0.9451951951951952
+  },
+  {
+   "run": "common_B",
+   "type": "initialization",
+   "group": 0,
+   "ari_median": 0.5518755511944475,
+   "jaccard_median": 0.6933641495177563
+  },
+  {
+   "run": "common_B",
+   "type": "initialization",
+   "group": 1,
+   "ari_median": 0.5518755511944475,
+   "jaccard_median": 0.6984994578119047
+  },
+  {
+   "run": "common_B",
+   "type": "initialization",
+   "group": 2,
+   "ari_median": 0.5518755511944475,
+   "jaccard_median": 0.6664687885291566
+  },
+  {
+   "run": "common_B",
+   "type": "initialization",
+   "group": 3,
+   "ari_median": 0.5518755511944475,
+   "jaccard_median": 0.9405882352941176
+  },
+  {
+   "run": "common_B",
+   "type": "subsample80",
+   "group": 0,
+   "ari_median": 0.9155528351507044,
+   "jaccard_median": 0.9275050009092562
+  },
+  {
+   "run": "common_B",
+   "type": "subsample80",
+   "group": 1,
+   "ari_median": 0.9155528351507044,
+   "jaccard_median": 0.9355803974706414
+  },
+  {
+   "run": "common_B",
+   "type": "subsample80",
+   "group": 2,
+   "ari_median": 0.9155528351507044,
+   "jaccard_median": 0.9581815291265352
+  },
+  {
+   "run": "common_B",
+   "type": "subsample80",
+   "group": 3,
+   "ari_median": 0.9155528351507044,
+   "jaccard_median": 0.9518002322880372
+  },
+  {
+   "run": "common_C",
+   "type": "initialization",
+   "group": 0,
+   "ari_median": 0.6517318452952481,
+   "jaccard_median": 0.8385542168674699
+  },
+  {
+   "run": "common_C",
+   "type": "initialization",
+   "group": 1,
+   "ari_median": 0.6517318452952481,
+   "jaccard_median": 0.8056322235639124
+  },
+  {
+   "run": "common_C",
+   "type": "initialization",
+   "group": 2,
+   "ari_median": 0.6517318452952481,
+   "jaccard_median": 0.700563236047107
+  },
+  {
+   "run": "common_C",
+   "type": "initialization",
+   "group": 3,
+   "ari_median": 0.6517318452952481,
+   "jaccard_median": 0.3719162820308769
+  },
+  {
+   "run": "common_C",
+   "type": "subsample80",
+   "group": 0,
+   "ari_median": 0.8602003746424622,
+   "jaccard_median": 0.956520277934146
+  },
+  {
+   "run": "common_C",
+   "type": "subsample80",
+   "group": 1,
+   "ari_median": 0.8602003746424622,
+   "jaccard_median": 0.8702185186826825
+  },
+  {
+   "run": "common_C",
+   "type": "subsample80",
+   "group": 2,
+   "ari_median": 0.8602003746424622,
+   "jaccard_median": 0.8683220338983051
+  },
+  {
+   "run": "common_C",
+   "type": "subsample80",
+   "group": 3,
+   "ari_median": 0.8602003746424622,
+   "jaccard_median": 0.8918918918918919
+  },
+  {
+   "run": "common_D",
+   "type": "initialization",
+   "group": 0,
+   "ari_median": 0.4576030344503038,
+   "jaccard_median": 0.627016129032258
+  },
+  {
+   "run": "common_D",
+   "type": "initialization",
+   "group": 1,
+   "ari_median": 0.4576030344503038,
+   "jaccard_median": 0.529755680456615
+  },
+  {
+   "run": "common_D",
+   "type": "initialization",
+   "group": 2,
+   "ari_median": 0.4576030344503038,
+   "jaccard_median": 0.56007631555595
+  },
+  {
+   "run": "common_D",
+   "type": "initialization",
+   "group": 3,
+   "ari_median": 0.4576030344503038,
+   "jaccard_median": 0.2295652173913043
+  },
+  {
+   "run": "common_D",
+   "type": "subsample80",
+   "group": 0,
+   "ari_median": 0.5618167131528865,
+   "jaccard_median": 0.6786796536796538
+  },
+  {
+   "run": "common_D",
+   "type": "subsample80",
+   "group": 1,
+   "ari_median": 0.5618167131528865,
+   "jaccard_median": 0.6274790718579695
+  },
+  {
+   "run": "common_D",
+   "type": "subsample80",
+   "group": 2,
+   "ari_median": 0.5618167131528865,
+   "jaccard_median": 0.7718485472431937
+  },
+  {
+   "run": "common_D",
+   "type": "subsample80",
+   "group": 3,
+   "ari_median": 0.5618167131528865,
+   "jaccard_median": 0.8518292682926829
+  },
+  {
+   "run": "max_A",
+   "type": "initialization",
+   "group": 0,
+   "ari_median": 0.9426035903576726,
+   "jaccard_median": 0.966867469879518
+  },
+  {
+   "run": "max_A",
+   "type": "initialization",
+   "group": 1,
+   "ari_median": 0.9426035903576726,
+   "jaccard_median": 0.953125
+  },
+  {
+   "run": "max_A",
+   "type": "initialization",
+   "group": 2,
+   "ari_median": 0.9426035903576726,
+   "jaccard_median": 0.9638045771790292
+  },
+  {
+   "run": "max_A",
+   "type": "initialization",
+   "group": 3,
+   "ari_median": 0.9426035903576726,
+   "jaccard_median": 0.9607692307692308
+  },
+  {
+   "run": "max_A",
+   "type": "subsample80",
+   "group": 0,
+   "ari_median": 0.8946424000844888,
+   "jaccard_median": 0.9419622810956444
+  },
+  {
+   "run": "max_A",
+   "type": "subsample80",
+   "group": 1,
+   "ari_median": 0.8946424000844888,
+   "jaccard_median": 0.9151822489924266
+  },
+  {
+   "run": "max_A",
+   "type": "subsample80",
+   "group": 2,
+   "ari_median": 0.8946424000844888,
+   "jaccard_median": 0.9236898559607722
+  },
+  {
+   "run": "max_A",
+   "type": "subsample80",
+   "group": 3,
+   "ari_median": 0.8946424000844888,
+   "jaccard_median": 0.9302325581395348
+  },
+  {
+   "run": "max_B",
+   "type": "initialization",
+   "group": 0,
+   "ari_median": 0.5518755511944475,
+   "jaccard_median": 0.6933641495177563
+  },
+  {
+   "run": "max_B",
+   "type": "initialization",
+   "group": 1,
+   "ari_median": 0.5518755511944475,
+   "jaccard_median": 0.6984994578119047
+  },
+  {
+   "run": "max_B",
+   "type": "initialization",
+   "group": 2,
+   "ari_median": 0.5518755511944475,
+   "jaccard_median": 0.6664687885291566
+  },
+  {
+   "run": "max_B",
+   "type": "initialization",
+   "group": 3,
+   "ari_median": 0.5518755511944475,
+   "jaccard_median": 0.9405882352941176
+  },
+  {
+   "run": "max_B",
+   "type": "subsample80",
+   "group": 0,
+   "ari_median": 0.9155528351507044,
+   "jaccard_median": 0.9275050009092562
+  },
+  {
+   "run": "max_B",
+   "type": "subsample80",
+   "group": 1,
+   "ari_median": 0.9155528351507044,
+   "jaccard_median": 0.9355803974706414
+  },
+  {
+   "run": "max_B",
+   "type": "subsample80",
+   "group": 2,
+   "ari_median": 0.9155528351507044,
+   "jaccard_median": 0.9581815291265352
+  },
+  {
+   "run": "max_B",
+   "type": "subsample80",
+   "group": 3,
+   "ari_median": 0.9155528351507044,
+   "jaccard_median": 0.9518002322880372
+  },
+  {
+   "run": "max_C",
+   "type": "initialization",
+   "group": 0,
+   "ari_median": 0.6250920311600763,
+   "jaccard_median": 0.8135391923990499
+  },
+  {
+   "run": "max_C",
+   "type": "initialization",
+   "group": 1,
+   "ari_median": 0.6250920311600763,
+   "jaccard_median": 0.7392499890557283
+  },
+  {
+   "run": "max_C",
+   "type": "initialization",
+   "group": 2,
+   "ari_median": 0.6250920311600763,
+   "jaccard_median": 0.7580645161290323
+  },
+  {
+   "run": "max_C",
+   "type": "initialization",
+   "group": 3,
+   "ari_median": 0.6250920311600763,
+   "jaccard_median": 0.8282493368700266
+  },
+  {
+   "run": "max_C",
+   "type": "subsample80",
+   "group": 0,
+   "ari_median": 0.8908055389388239,
+   "jaccard_median": 0.9510086455331412
+  },
+  {
+   "run": "max_C",
+   "type": "subsample80",
+   "group": 1,
+   "ari_median": 0.8908055389388239,
+   "jaccard_median": 0.9107377049180329
+  },
+  {
+   "run": "max_C",
+   "type": "subsample80",
+   "group": 2,
+   "ari_median": 0.8908055389388239,
+   "jaccard_median": 0.868017458855564
+  },
+  {
+   "run": "max_C",
+   "type": "subsample80",
+   "group": 3,
+   "ari_median": 0.8908055389388239,
+   "jaccard_median": 0.8514705882352941
+  },
+  {
+   "run": "max_D",
+   "type": "initialization",
+   "group": 0,
+   "ari_median": 0.4576030344503038,
+   "jaccard_median": 0.627016129032258
+  },
+  {
+   "run": "max_D",
+   "type": "initialization",
+   "group": 1,
+   "ari_median": 0.4576030344503038,
+   "jaccard_median": 0.529755680456615
+  },
+  {
+   "run": "max_D",
+   "type": "initialization",
+   "group": 2,
+   "ari_median": 0.4576030344503038,
+   "jaccard_median": 0.56007631555595
+  },
+  {
+   "run": "max_D",
+   "type": "initialization",
+   "group": 3,
+   "ari_median": 0.4576030344503038,
+   "jaccard_median": 0.2295652173913043
+  },
+  {
+   "run": "max_D",
+   "type": "subsample80",
+   "group": 0,
+   "ari_median": 0.5618167131528865,
+   "jaccard_median": 0.6786796536796538
+  },
+  {
+   "run": "max_D",
+   "type": "subsample80",
+   "group": 1,
+   "ari_median": 0.5618167131528865,
+   "jaccard_median": 0.6274790718579695
+  },
+  {
+   "run": "max_D",
+   "type": "subsample80",
+   "group": 2,
+   "ari_median": 0.5618167131528865,
+   "jaccard_median": 0.7718485472431937
+  },
+  {
+   "run": "max_D",
+   "type": "subsample80",
+   "group": 3,
+   "ari_median": 0.5618167131528865,
+   "jaccard_median": 0.8518292682926829
+  }
+ ],
+ "variant_comparisons": [
+  {
+   "run1": "common_A",
+   "run2": "common_B",
+   "shared_n": 1075,
+   "ari": 0.3952618083770498
+  },
+  {
+   "run1": "common_A",
+   "run2": "common_C",
+   "shared_n": 1075,
+   "ari": 0.7394011635251722
+  },
+  {
+   "run1": "common_A",
+   "run2": "common_D",
+   "shared_n": 1075,
+   "ari": 0.3498013296550123
+  },
+  {
+   "run1": "common_A",
+   "run2": "max_A",
+   "shared_n": 1075,
+   "ari": 0.5929423889631057
+  },
+  {
+   "run1": "common_B",
+   "run2": "max_B",
+   "shared_n": 1075,
+   "ari": 1.0
+  },
+  {
+   "run1": "common_C",
+   "run2": "max_C",
+   "shared_n": 1075,
+   "ari": 0.9042031967191084
+  },
+  {
+   "run1": "common_D",
+   "run2": "max_D",
+   "shared_n": 1075,
+   "ari": 1.0
+  },
+  {
+   "run1": "common_A",
+   "run2": "common_B",
+   "shared_n": 1075,
+   "ari": 0.3952618083770498
+  },
+  {
+   "run1": "common_A",
+   "run2": "common_C",
+   "shared_n": 1075,
+   "ari": 0.7394011635251722
+  },
+  {
+   "run1": "common_A",
+   "run2": "common_D",
+   "shared_n": 1075,
+   "ari": 0.3498013296550123
+  },
+  {
+   "run1": "common_B",
+   "run2": "common_C",
+   "shared_n": 1075,
+   "ari": 0.3183204316656891
+  },
+  {
+   "run1": "common_B",
+   "run2": "common_D",
+   "shared_n": 1075,
+   "ari": 0.692436575596042
+  },
+  {
+   "run1": "common_C",
+   "run2": "common_D",
+   "shared_n": 1075,
+   "ari": 0.3898362281008194
+  }
+ ],
+ "cohort_sensitivities": [
+  {
+   "restriction": "hscrp_le10",
+   "variant": "A",
+   "n": 987,
+   "ari": 0.8469936116005691,
+   "jaccard_min": 0.8725
+  },
+  {
+   "restriction": "hscrp_le10",
+   "variant": "B",
+   "n": 980,
+   "ari": 0.9120885347061134,
+   "jaccard_min": 0.875
+  },
+  {
+   "restriction": "hscrp_le10",
+   "variant": "C",
+   "n": 987,
+   "ari": 0.5016838207480224,
+   "jaccard_min": 0.5570175438596491
+  },
+  {
+   "restriction": "hscrp_le10",
+   "variant": "D",
+   "n": 980,
+   "ari": 0.8367557022607743,
+   "jaccard_min": 0.834920634920635
+  },
+  {
+   "restriction": "known_alcohol",
+   "variant": "A",
+   "n": 943,
+   "ari": 0.7135846373438699,
+   "jaccard_min": 0.7525252525252525
+  },
+  {
+   "restriction": "known_alcohol",
+   "variant": "B",
+   "n": 936,
+   "ari": 0.9356860887795496,
+   "jaccard_min": 0.9428571428571428
+  },
+  {
+   "restriction": "known_alcohol",
+   "variant": "C",
+   "n": 943,
+   "ari": 0.914376586798414,
+   "jaccard_min": 0.7321428571428571
+  },
+  {
+   "restriction": "known_alcohol",
+   "variant": "D",
+   "n": 936,
+   "ari": 0.301693546498782,
+   "jaccard_min": 0.3312368972746331
+  },
+  {
+   "restriction": "age_below80",
+   "variant": "A",
+   "n": 1039,
+   "ari": 0.6351206461178792,
+   "jaccard_min": 0.6666666666666666
+  },
+  {
+   "restriction": "age_below80",
+   "variant": "B",
+   "n": 1032,
+   "ari": 0.9940170386108016,
+   "jaccard_min": 0.9947916666666666
+  },
+  {
+   "restriction": "age_below80",
+   "variant": "C",
+   "n": 1039,
+   "ari": 0.95051265070543,
+   "jaccard_min": 0.8723404255319149
+  },
+  {
+   "restriction": "age_below80",
+   "variant": "D",
+   "n": 1032,
+   "ari": 0.377597129803473,
+   "jaccard_min": 0.4008264462809917
+  }
+ ],
+ "survey_global": [
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge8",
+   "F": 30.614537597741872,
+   "p": 1.222136157531257e-06,
+   "p_holm_primary": null
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge12",
+   "F": 6.418148554313255,
+   "p": 0.0051850048637184,
+   "p_holm_primary": 0.0069267027546827
+  },
+  {
+   "run": "common_A",
+   "outcome": "lsm_ge15",
+   "F": 3.216643813201661,
+   "p": 0.0530541935515823,
+   "p_holm_primary": null
+  },
+  {
+   "run": "common_A",
+   "outcome": "log_lsm",
+   "F": 41.96028797078398,
+   "p": 1.561869161711708e-07,
+   "p_holm_primary": 1.0933084131981957e-06
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge8",
+   "F": 29.35857493969816,
+   "p": 1.5956378877900585e-06,
+   "p_holm_primary": null
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge12",
+   "F": 13.718444695733966,
+   "p": 0.0001421009976987,
+   "p_holm_primary": 0.0004263029930962
+  },
+  {
+   "run": "common_B",
+   "outcome": "lsm_ge15",
+   "F": 4.5677995211794125,
+   "p": 0.0182890682504855,
+   "p_holm_primary": null
+  },
+  {
+   "run": "common_B",
+   "outcome": "log_lsm",
+   "F": 45.42459995416751,
+   "p": 9.190717027089864e-08,
+   "p_holm_primary": 7.35257362167189e-07
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge8",
+   "F": 17.863272917417255,
+   "p": 3.257785731765943e-05,
+   "p_holm_primary": null
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge12",
+   "F": 7.076645501906697,
+   "p": 0.0034633513773413,
+   "p_holm_primary": 0.0069267027546827
+  },
+  {
+   "run": "common_C",
+   "outcome": "lsm_ge15",
+   "F": 3.1651544753310965,
+   "p": 0.055408451795767,
+   "p_holm_primary": null
+  },
+  {
+   "run": "common_C",
+   "outcome": "log_lsm",
+   "F": 41.85909602303017,
+   "p": 1.5871658962562793e-07,
+   "p_holm_primary": 1.0933084131981957e-06
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge8",
+   "F": 22.963148458199893,
+   "p": 7.351058225195401e-06,
+   "p_holm_primary": null
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge12",
+   "F": 16.474824609900192,
+   "p": 5.171280191578245e-05,
+   "p_holm_primary": 0.0002068512076631
+  },
+  {
+   "run": "common_D",
+   "outcome": "lsm_ge15",
+   "F": 5.0053006379493885,
+   "p": 0.013323235440596,
+   "p_holm_primary": null
+  },
+  {
+   "run": "common_D",
+   "outcome": "log_lsm",
+   "F": 40.38551756120472,
+   "p": 2.013549520677469e-07,
+   "p_holm_primary": 1.0933084131981957e-06
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge8",
+   "F": 34.37732399875866,
+   "p": 5.792888623428059e-07,
+   "p_holm_primary": null
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge12",
+   "F": 10.88723406682375,
+   "p": 0.0004725480981957,
+   "p_holm_primary": 0.0009450961963914
+  },
+  {
+   "run": "max_A",
+   "outcome": "lsm_ge15",
+   "F": 4.965335738466048,
+   "p": 0.0137073018849461,
+   "p_holm_primary": null
+  },
+  {
+   "run": "max_A",
+   "outcome": "log_lsm",
+   "F": 49.91503948134582,
+   "p": 4.8660899699075064e-08,
+   "p_holm_primary": 3.892871975926005e-07
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge8",
+   "F": 29.35857493969816,
+   "p": 1.5956378877900585e-06,
+   "p_holm_primary": null
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge12",
+   "F": 13.718444695733966,
+   "p": 0.0001421009976987,
+   "p_holm_primary": 0.0004263029930962
+  },
+  {
+   "run": "max_B",
+   "outcome": "lsm_ge15",
+   "F": 4.5677995211794125,
+   "p": 0.0182890682504855,
+   "p_holm_primary": null
+  },
+  {
+   "run": "max_B",
+   "outcome": "log_lsm",
+   "F": 45.42459995416751,
+   "p": 9.190717027089864e-08,
+   "p_holm_primary": 6.433501918962905e-07
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge8",
+   "F": 12.173745345943244,
+   "p": 0.0002673047887393,
+   "p_holm_primary": null
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge12",
+   "F": 7.536348943988659,
+   "p": 0.0026446766203387,
+   "p_holm_primary": 0.0026446766203387
+  },
+  {
+   "run": "max_C",
+   "outcome": "lsm_ge15",
+   "F": 3.2211193789569124,
+   "p": 0.0528548950279908,
+   "p_holm_primary": null
+  },
+  {
+   "run": "max_C",
+   "outcome": "log_lsm",
+   "F": 40.08613173103769,
+   "p": 2.1152624017485527e-07,
+   "p_holm_primary": 1.2081297124064813e-06
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge8",
+   "F": 22.963148458199893,
+   "p": 7.351058225195401e-06,
+   "p_holm_primary": null
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge12",
+   "F": 16.474824609900192,
+   "p": 5.171280191578245e-05,
+   "p_holm_primary": 0.0002068512076631
+  },
+  {
+   "run": "max_D",
+   "outcome": "lsm_ge15",
+   "F": 5.0053006379493885,
+   "p": 0.013323235440596,
+   "p_holm_primary": null
+  },
+  {
+   "run": "max_D",
+   "outcome": "log_lsm",
+   "F": 40.38551756120472,
+   "p": 2.013549520677469e-07,
+   "p_holm_primary": 1.2081297124064813e-06
+  }
+ ],
+ "survey_proportions": [
+  {
+   "run": "common_A",
+   "cut": 8,
+   "group": 0,
+   "events": 32,
+   "weighted_percent": 7.46793837430517,
+   "low": 4.419308855136902,
+   "high": 12.34795004554233
+  },
+  {
+   "run": "common_A",
+   "cut": 8,
+   "group": 1,
+   "events": 25,
+   "weighted_percent": 5.906690153730912,
+   "low": 3.99817516902756,
+   "high": 8.644197771093184
+  },
+  {
+   "run": "common_A",
+   "cut": 8,
+   "group": 2,
+   "events": 73,
+   "weighted_percent": 29.30744327624864,
+   "low": 23.590791215729467,
+   "high": 35.76104236256427
+  },
+  {
+   "run": "common_A",
+   "cut": 8,
+   "group": 3,
+   "events": 8,
+   "weighted_percent": 13.76632037399061,
+   "low": 6.330375096339039,
+   "high": 27.38339020538005
+  },
+  {
+   "run": "common_A",
+   "cut": 12,
+   "group": 0,
+   "events": 6,
+   "weighted_percent": 1.076985460089973,
+   "low": 0.3675351921098473,
+   "high": 3.1130925619676324
+  },
+  {
+   "run": "common_A",
+   "cut": 12,
+   "group": 1,
+   "events": 8,
+   "weighted_percent": 1.8962704226072864,
+   "low": 0.7933777390524217,
+   "high": 4.463342372870509
+  },
+  {
+   "run": "common_A",
+   "cut": 12,
+   "group": 2,
+   "events": 24,
+   "weighted_percent": 8.783961441901793,
+   "low": 5.714720471167893,
+   "high": 13.26962240317053
+  },
+  {
+   "run": "common_A",
+   "cut": 12,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.856727200590421,
+   "low": 2.034094868697608,
+   "high": 15.71106802818367
+  },
+  {
+   "run": "common_A",
+   "cut": 15,
+   "group": 0,
+   "events": 3,
+   "weighted_percent": 0.4571392803557948,
+   "low": 0.0838575341767808,
+   "high": 2.4512748759855896
+  },
+  {
+   "run": "common_A",
+   "cut": 15,
+   "group": 1,
+   "events": 1,
+   "weighted_percent": 0.5803900795444938,
+   "low": 0.0658086160135434,
+   "high": 4.920552243867278
+  },
+  {
+   "run": "common_A",
+   "cut": 15,
+   "group": 2,
+   "events": 9,
+   "weighted_percent": 2.816704294718093,
+   "low": 1.3244945397435732,
+   "high": 5.889731109549367
+  },
+  {
+   "run": "common_A",
+   "cut": 15,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.856727200590421,
+   "low": 2.034094868697608,
+   "high": 15.71106802818367
+  },
+  {
+   "run": "common_B",
+   "cut": 8,
+   "group": 0,
+   "events": 25,
+   "weighted_percent": 9.346807696535684,
+   "low": 5.587319875789182,
+   "high": 15.227903774762396
+  },
+  {
+   "run": "common_B",
+   "cut": 8,
+   "group": 1,
+   "events": 20,
+   "weighted_percent": 4.451997578938378,
+   "low": 2.261045343639113,
+   "high": 8.579620042390843
+  },
+  {
+   "run": "common_B",
+   "cut": 8,
+   "group": 2,
+   "events": 85,
+   "weighted_percent": 25.0575247138402,
+   "low": 20.209605113839384,
+   "high": 30.62206254669066
+  },
+  {
+   "run": "common_B",
+   "cut": 8,
+   "group": 3,
+   "events": 8,
+   "weighted_percent": 13.76632037399061,
+   "low": 6.330375096339039,
+   "high": 27.38339020538005
+  },
+  {
+   "run": "common_B",
+   "cut": 12,
+   "group": 0,
+   "events": 5,
+   "weighted_percent": 1.6197498593934716,
+   "low": 0.5572739044088906,
+   "high": 4.61391303665117
+  },
+  {
+   "run": "common_B",
+   "cut": 12,
+   "group": 1,
+   "events": 7,
+   "weighted_percent": 1.030760509723008,
+   "low": 0.4733193593388112,
+   "high": 2.230005428095562
+  },
+  {
+   "run": "common_B",
+   "cut": 12,
+   "group": 2,
+   "events": 26,
+   "weighted_percent": 7.4045527796875055,
+   "low": 4.750757009057312,
+   "high": 11.36390810472816
+  },
+  {
+   "run": "common_B",
+   "cut": 12,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.856727200590421,
+   "low": 2.034094868697608,
+   "high": 15.71106802818367
+  },
+  {
+   "run": "common_B",
+   "cut": 15,
+   "group": 0,
+   "events": 1,
+   "weighted_percent": 0.4623726866119366,
+   "low": 0.0525385230285679,
+   "high": 3.943051670020286
+  },
+  {
+   "run": "common_B",
+   "cut": 15,
+   "group": 1,
+   "events": 2,
+   "weighted_percent": 0.1892846966460976,
+   "low": 0.0415728109166613,
+   "high": 0.8573285995803706
+  },
+  {
+   "run": "common_B",
+   "cut": 15,
+   "group": 2,
+   "events": 10,
+   "weighted_percent": 2.727497872768695,
+   "low": 1.247805392697508,
+   "high": 5.857779270907028
+  },
+  {
+   "run": "common_B",
+   "cut": 15,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.856727200590421,
+   "low": 2.034094868697608,
+   "high": 15.71106802818367
+  },
+  {
+   "run": "common_C",
+   "cut": 8,
+   "group": 0,
+   "events": 31,
+   "weighted_percent": 7.939902116351334,
+   "low": 4.847129218149226,
+   "high": 12.741805022734312
+  },
+  {
+   "run": "common_C",
+   "cut": 8,
+   "group": 1,
+   "events": 33,
+   "weighted_percent": 7.335198373978183,
+   "low": 5.008197646993408,
+   "high": 10.622505624547818
+  },
+  {
+   "run": "common_C",
+   "cut": 8,
+   "group": 2,
+   "events": 66,
+   "weighted_percent": 25.04245292909126,
+   "low": 18.833773863204826,
+   "high": 32.47885954704596
+  },
+  {
+   "run": "common_C",
+   "cut": 8,
+   "group": 3,
+   "events": 8,
+   "weighted_percent": 14.877071343043957,
+   "low": 6.264773197589794,
+   "high": 31.36696319091318
+  },
+  {
+   "run": "common_C",
+   "cut": 12,
+   "group": 0,
+   "events": 5,
+   "weighted_percent": 0.8332904856921758,
+   "low": 0.2569480905812024,
+   "high": 2.6678093857250165
+  },
+  {
+   "run": "common_C",
+   "cut": 12,
+   "group": 1,
+   "events": 10,
+   "weighted_percent": 2.010712294576743,
+   "low": 0.9239612182940162,
+   "high": 4.319952192844864
+  },
+  {
+   "run": "common_C",
+   "cut": 12,
+   "group": 2,
+   "events": 23,
+   "weighted_percent": 8.339043113682704,
+   "low": 5.268618579974462,
+   "high": 12.954148059150386
+  },
+  {
+   "run": "common_C",
+   "cut": 12,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 6.329283790645366,
+   "low": 2.081434040047577,
+   "high": 17.68090313292089
+  },
+  {
+   "run": "common_C",
+   "cut": 15,
+   "group": 0,
+   "events": 3,
+   "weighted_percent": 0.4957881289095157,
+   "low": 0.0912570926942989,
+   "high": 2.646060177590298
+  },
+  {
+   "run": "common_C",
+   "cut": 15,
+   "group": 1,
+   "events": 1,
+   "weighted_percent": 0.552804860003928,
+   "low": 0.0638066039112735,
+   "high": 4.61625884931035
+  },
+  {
+   "run": "common_C",
+   "cut": 15,
+   "group": 2,
+   "events": 9,
+   "weighted_percent": 2.601569902125268,
+   "low": 1.19180782248012,
+   "high": 5.584655516103095
+  },
+  {
+   "run": "common_C",
+   "cut": 15,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 6.329283790645366,
+   "low": 2.081434040047577,
+   "high": 17.68090313292089
+  },
+  {
+   "run": "common_D",
+   "cut": 8,
+   "group": 0,
+   "events": 28,
+   "weighted_percent": 9.070960493920715,
+   "low": 5.609090993695602,
+   "high": 14.344750849674382
+  },
+  {
+   "run": "common_D",
+   "cut": 8,
+   "group": 1,
+   "events": 24,
+   "weighted_percent": 5.338524046277358,
+   "low": 3.0141466470902705,
+   "high": 9.283779643447174
+  },
+  {
+   "run": "common_D",
+   "cut": 8,
+   "group": 2,
+   "events": 78,
+   "weighted_percent": 24.05041402850642,
+   "low": 19.04567810068224,
+   "high": 29.88478629024626
+  },
+  {
+   "run": "common_D",
+   "cut": 8,
+   "group": 3,
+   "events": 8,
+   "weighted_percent": 13.855855033347284,
+   "low": 6.375259749658638,
+   "high": 27.53275292544973
+  },
+  {
+   "run": "common_D",
+   "cut": 12,
+   "group": 0,
+   "events": 5,
+   "weighted_percent": 1.083280156190204,
+   "low": 0.3666430664095764,
+   "high": 3.156275702174579
+  },
+  {
+   "run": "common_D",
+   "cut": 12,
+   "group": 1,
+   "events": 8,
+   "weighted_percent": 1.1504105117994454,
+   "low": 0.5119734200068073,
+   "high": 2.5644646696990545
+  },
+  {
+   "run": "common_D",
+   "cut": 12,
+   "group": 2,
+   "events": 25,
+   "weighted_percent": 7.735608790459521,
+   "low": 5.061444252508944,
+   "high": 11.649278281942404
+  },
+  {
+   "run": "common_D",
+   "cut": 12,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.894818721098732,
+   "low": 2.0836013036929435,
+   "high": 15.568874780324728
+  },
+  {
+   "run": "common_D",
+   "cut": 15,
+   "group": 0,
+   "events": 1,
+   "weighted_percent": 0.4230724222276966,
+   "low": 0.0483677656293711,
+   "high": 3.596169436866969
+  },
+  {
+   "run": "common_D",
+   "cut": 15,
+   "group": 1,
+   "events": 2,
+   "weighted_percent": 0.1972186197387384,
+   "low": 0.0430915949609441,
+   "high": 0.8976657818469156
+  },
+  {
+   "run": "common_D",
+   "cut": 15,
+   "group": 2,
+   "events": 10,
+   "weighted_percent": 2.765256967447344,
+   "low": 1.288040009088247,
+   "high": 5.8364819490173625
+  },
+  {
+   "run": "common_D",
+   "cut": 15,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.894818721098732,
+   "low": 2.0836013036929435,
+   "high": 15.568874780324728
+  },
+  {
+   "run": "max_A",
+   "cut": 8,
+   "group": 0,
+   "events": 23,
+   "weighted_percent": 7.399517106306938,
+   "low": 4.320244450178187,
+   "high": 12.389359266194806
+  },
+  {
+   "run": "max_A",
+   "cut": 8,
+   "group": 1,
+   "events": 28,
+   "weighted_percent": 5.506963201528165,
+   "low": 3.166496071577701,
+   "high": 9.409255436337368
+  },
+  {
+   "run": "max_A",
+   "cut": 8,
+   "group": 2,
+   "events": 79,
+   "weighted_percent": 27.559170553901065,
+   "low": 22.570419792301976,
+   "high": 33.17810166801696
+  },
+  {
+   "run": "max_A",
+   "cut": 8,
+   "group": 3,
+   "events": 8,
+   "weighted_percent": 13.55851482706501,
+   "low": 6.239009028295857,
+   "high": 26.99298745732659
+  },
+  {
+   "run": "max_A",
+   "cut": 12,
+   "group": 0,
+   "events": 3,
+   "weighted_percent": 0.9604592936587992,
+   "low": 0.2587546909676513,
+   "high": 3.49834010735668
+  },
+  {
+   "run": "max_A",
+   "cut": 12,
+   "group": 1,
+   "events": 9,
+   "weighted_percent": 1.2736769550016922,
+   "low": 0.5966404113849092,
+   "high": 2.698126194480302
+  },
+  {
+   "run": "max_A",
+   "cut": 12,
+   "group": 2,
+   "events": 26,
+   "weighted_percent": 8.59985981543874,
+   "low": 5.847897305042091,
+   "high": 12.47527332816575
+  },
+  {
+   "run": "max_A",
+   "cut": 12,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.76831865233288,
+   "low": 2.0075070254704945,
+   "high": 15.46280180817522
+  },
+  {
+   "run": "max_A",
+   "cut": 15,
+   "group": 0,
+   "events": 1,
+   "weighted_percent": 0.3593848236279592,
+   "low": 0.0422443125736886,
+   "high": 2.986263642789523
+  },
+  {
+   "run": "max_A",
+   "cut": 15,
+   "group": 1,
+   "events": 2,
+   "weighted_percent": 0.1989524451188305,
+   "low": 0.043580107593528,
+   "high": 0.9032545304006968
+  },
+  {
+   "run": "max_A",
+   "cut": 15,
+   "group": 2,
+   "events": 10,
+   "weighted_percent": 3.150550413524167,
+   "low": 1.49087290857372,
+   "high": 6.535250612474794
+  },
+  {
+   "run": "max_A",
+   "cut": 15,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.76831865233288,
+   "low": 2.0075070254704945,
+   "high": 15.46280180817522
+  },
+  {
+   "run": "max_B",
+   "cut": 8,
+   "group": 0,
+   "events": 25,
+   "weighted_percent": 9.346807696535684,
+   "low": 5.587319875789182,
+   "high": 15.227903774762396
+  },
+  {
+   "run": "max_B",
+   "cut": 8,
+   "group": 1,
+   "events": 20,
+   "weighted_percent": 4.451997578938378,
+   "low": 2.261045343639113,
+   "high": 8.579620042390843
+  },
+  {
+   "run": "max_B",
+   "cut": 8,
+   "group": 2,
+   "events": 85,
+   "weighted_percent": 25.0575247138402,
+   "low": 20.209605113839384,
+   "high": 30.62206254669066
+  },
+  {
+   "run": "max_B",
+   "cut": 8,
+   "group": 3,
+   "events": 8,
+   "weighted_percent": 13.76632037399061,
+   "low": 6.330375096339039,
+   "high": 27.38339020538005
+  },
+  {
+   "run": "max_B",
+   "cut": 12,
+   "group": 0,
+   "events": 5,
+   "weighted_percent": 1.6197498593934716,
+   "low": 0.5572739044088906,
+   "high": 4.61391303665117
+  },
+  {
+   "run": "max_B",
+   "cut": 12,
+   "group": 1,
+   "events": 7,
+   "weighted_percent": 1.030760509723008,
+   "low": 0.4733193593388112,
+   "high": 2.230005428095562
+  },
+  {
+   "run": "max_B",
+   "cut": 12,
+   "group": 2,
+   "events": 26,
+   "weighted_percent": 7.4045527796875055,
+   "low": 4.750757009057312,
+   "high": 11.36390810472816
+  },
+  {
+   "run": "max_B",
+   "cut": 12,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.856727200590421,
+   "low": 2.034094868697608,
+   "high": 15.71106802818367
+  },
+  {
+   "run": "max_B",
+   "cut": 15,
+   "group": 0,
+   "events": 1,
+   "weighted_percent": 0.4623726866119366,
+   "low": 0.0525385230285679,
+   "high": 3.943051670020286
+  },
+  {
+   "run": "max_B",
+   "cut": 15,
+   "group": 1,
+   "events": 2,
+   "weighted_percent": 0.1892846966460976,
+   "low": 0.0415728109166613,
+   "high": 0.8573285995803706
+  },
+  {
+   "run": "max_B",
+   "cut": 15,
+   "group": 2,
+   "events": 10,
+   "weighted_percent": 2.727497872768695,
+   "low": 1.247805392697508,
+   "high": 5.857779270907028
+  },
+  {
+   "run": "max_B",
+   "cut": 15,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.856727200590421,
+   "low": 2.034094868697608,
+   "high": 15.71106802818367
+  },
+  {
+   "run": "max_C",
+   "cut": 8,
+   "group": 0,
+   "events": 30,
+   "weighted_percent": 7.400693498555568,
+   "low": 4.4992740196371495,
+   "high": 11.939224121873076
+  },
+  {
+   "run": "max_C",
+   "cut": 8,
+   "group": 1,
+   "events": 38,
+   "weighted_percent": 8.40351010830372,
+   "low": 6.058613062825772,
+   "high": 11.544435472639892
+  },
+  {
+   "run": "max_C",
+   "cut": 8,
+   "group": 2,
+   "events": 60,
+   "weighted_percent": 25.31462984748371,
+   "low": 17.671005167704863,
+   "high": 34.86439315206774
+  },
+  {
+   "run": "max_C",
+   "cut": 8,
+   "group": 3,
+   "events": 10,
+   "weighted_percent": 16.653483934802296,
+   "low": 7.244920096866025,
+   "high": 33.82477074025199
+  },
+  {
+   "run": "max_C",
+   "cut": 12,
+   "group": 0,
+   "events": 5,
+   "weighted_percent": 0.8335595256272659,
+   "low": 0.2541638093246341,
+   "high": 2.698028256176089
+  },
+  {
+   "run": "max_C",
+   "cut": 12,
+   "group": 1,
+   "events": 11,
+   "weighted_percent": 2.004008312269904,
+   "low": 0.9565308270659144,
+   "high": 4.150488267107553
+  },
+  {
+   "run": "max_C",
+   "cut": 12,
+   "group": 2,
+   "events": 20,
+   "weighted_percent": 8.350694587701229,
+   "low": 4.684574468441195,
+   "high": 14.450912475598049
+  },
+  {
+   "run": "max_C",
+   "cut": 12,
+   "group": 3,
+   "events": 6,
+   "weighted_percent": 8.749167333747268,
+   "low": 3.703768015572964,
+   "high": 19.29073168061553
+  },
+  {
+   "run": "max_C",
+   "cut": 15,
+   "group": 0,
+   "events": 3,
+   "weighted_percent": 0.4959482013072095,
+   "low": 0.0906800892772866,
+   "high": 2.6641459639027207
+  },
+  {
+   "run": "max_C",
+   "cut": 15,
+   "group": 1,
+   "events": 1,
+   "weighted_percent": 0.5166516718816526,
+   "low": 0.0591910218771097,
+   "high": 4.355537372567415
+  },
+  {
+   "run": "max_C",
+   "cut": 15,
+   "group": 2,
+   "events": 8,
+   "weighted_percent": 2.71039555783055,
+   "low": 1.1820458252202424,
+   "high": 6.093010696301691
+  },
+  {
+   "run": "max_C",
+   "cut": 15,
+   "group": 3,
+   "events": 5,
+   "weighted_percent": 6.535664879050744,
+   "low": 2.441457549693752,
+   "high": 16.345340450258895
+  },
+  {
+   "run": "max_D",
+   "cut": 8,
+   "group": 0,
+   "events": 28,
+   "weighted_percent": 9.070960493920715,
+   "low": 5.609090993695602,
+   "high": 14.344750849674382
+  },
+  {
+   "run": "max_D",
+   "cut": 8,
+   "group": 1,
+   "events": 24,
+   "weighted_percent": 5.338524046277358,
+   "low": 3.0141466470902705,
+   "high": 9.283779643447174
+  },
+  {
+   "run": "max_D",
+   "cut": 8,
+   "group": 2,
+   "events": 78,
+   "weighted_percent": 24.05041402850642,
+   "low": 19.04567810068224,
+   "high": 29.88478629024626
+  },
+  {
+   "run": "max_D",
+   "cut": 8,
+   "group": 3,
+   "events": 8,
+   "weighted_percent": 13.855855033347284,
+   "low": 6.375259749658638,
+   "high": 27.53275292544973
+  },
+  {
+   "run": "max_D",
+   "cut": 12,
+   "group": 0,
+   "events": 5,
+   "weighted_percent": 1.083280156190204,
+   "low": 0.3666430664095764,
+   "high": 3.156275702174579
+  },
+  {
+   "run": "max_D",
+   "cut": 12,
+   "group": 1,
+   "events": 8,
+   "weighted_percent": 1.1504105117994454,
+   "low": 0.5119734200068073,
+   "high": 2.5644646696990545
+  },
+  {
+   "run": "max_D",
+   "cut": 12,
+   "group": 2,
+   "events": 25,
+   "weighted_percent": 7.735608790459521,
+   "low": 5.061444252508944,
+   "high": 11.649278281942404
+  },
+  {
+   "run": "max_D",
+   "cut": 12,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.894818721098732,
+   "low": 2.0836013036929435,
+   "high": 15.568874780324728
+  },
+  {
+   "run": "max_D",
+   "cut": 15,
+   "group": 0,
+   "events": 1,
+   "weighted_percent": 0.4230724222276966,
+   "low": 0.0483677656293711,
+   "high": 3.596169436866969
+  },
+  {
+   "run": "max_D",
+   "cut": 15,
+   "group": 1,
+   "events": 2,
+   "weighted_percent": 0.1972186197387384,
+   "low": 0.0430915949609441,
+   "high": 0.8976657818469156
+  },
+  {
+   "run": "max_D",
+   "cut": 15,
+   "group": 2,
+   "events": 10,
+   "weighted_percent": 2.765256967447344,
+   "low": 1.288040009088247,
+   "high": 5.8364819490173625
+  },
+  {
+   "run": "max_D",
+   "cut": 15,
+   "group": 3,
+   "events": 4,
+   "weighted_percent": 5.894818721098732,
+   "low": 2.0836013036929435,
+   "high": 15.568874780324728
+  }
+ ],
+ "survey_adjusted_effects": [
+  {
+   "run": "common_A",
+   "group": 1,
+   "ratio": 1.0678007462106085,
+   "low": 0.985111018125516,
+   "high": 1.1574314088756403
+  },
+  {
+   "run": "common_A",
+   "group": 2,
+   "ratio": 1.3901627739373357,
+   "low": 1.2996669853773928,
+   "high": 1.48695978260922
+  },
+  {
+   "run": "common_A",
+   "group": 3,
+   "ratio": 1.3349466011867963,
+   "low": 1.2067952922114578,
+   "high": 1.4767064799817915
+  },
+  {
+   "run": "common_B",
+   "group": 1,
+   "ratio": 0.9631342257909544,
+   "low": 0.8705205171397055,
+   "high": 1.065601003796986
+  },
+  {
+   "run": "common_B",
+   "group": 2,
+   "ratio": 1.2863984842561775,
+   "low": 1.2007079796519808,
+   "high": 1.3782044330014638
+  },
+  {
+   "run": "common_B",
+   "group": 3,
+   "ratio": 1.286996715977022,
+   "low": 1.1566281180877285,
+   "high": 1.4320597269190782
+  },
+  {
+   "run": "common_C",
+   "group": 1,
+   "ratio": 1.0870418576242231,
+   "low": 1.0000524257097814,
+   "high": 1.1815980541104587
+  },
+  {
+   "run": "common_C",
+   "group": 2,
+   "ratio": 1.3764341982358796,
+   "low": 1.2877343368099008,
+   "high": 1.4712437557319955
+  },
+  {
+   "run": "common_C",
+   "group": 3,
+   "ratio": 1.3683228095070938,
+   "low": 1.2286715401351036,
+   "high": 1.5238468946806645
+  },
+  {
+   "run": "common_D",
+   "group": 1,
+   "ratio": 0.956868785491959,
+   "low": 0.8678560564254076,
+   "high": 1.0550112151317943
+  },
+  {
+   "run": "common_D",
+   "group": 2,
+   "ratio": 1.2700143922124798,
+   "low": 1.180039504056886,
+   "high": 1.3668496273910162
+  },
+  {
+   "run": "common_D",
+   "group": 3,
+   "ratio": 1.2817204087232803,
+   "low": 1.147531316102572,
+   "high": 1.4316011973575904
+  },
+  {
+   "run": "max_A",
+   "group": 1,
+   "ratio": 1.0430072134028343,
+   "low": 0.9782692377272952,
+   "high": 1.1120292913816447
+  },
+  {
+   "run": "max_A",
+   "group": 2,
+   "ratio": 1.367366672892851,
+   "low": 1.2929713670309964,
+   "high": 1.446042554237973
+  },
+  {
+   "run": "max_A",
+   "group": 3,
+   "ratio": 1.3286344532406846,
+   "low": 1.1983630978873034,
+   "high": 1.4730673144477808
+  },
+  {
+   "run": "max_B",
+   "group": 1,
+   "ratio": 0.9631342257909544,
+   "low": 0.8705205171397055,
+   "high": 1.065601003796986
+  },
+  {
+   "run": "max_B",
+   "group": 2,
+   "ratio": 1.2863984842561775,
+   "low": 1.2007079796519808,
+   "high": 1.3782044330014638
+  },
+  {
+   "run": "max_B",
+   "group": 3,
+   "ratio": 1.286996715977022,
+   "low": 1.1566281180877285,
+   "high": 1.4320597269190782
+  },
+  {
+   "run": "max_C",
+   "group": 1,
+   "ratio": 1.106493697268158,
+   "low": 1.023342438331424,
+   "high": 1.1964013767380202
+  },
+  {
+   "run": "max_C",
+   "group": 2,
+   "ratio": 1.3700245319096895,
+   "low": 1.282748854267508,
+   "high": 1.4632382728622078
+  },
+  {
+   "run": "max_C",
+   "group": 3,
+   "ratio": 1.3952933602242608,
+   "low": 1.2556735862692006,
+   "high": 1.5504376156149628
+  },
+  {
+   "run": "max_D",
+   "group": 1,
+   "ratio": 0.956868785491959,
+   "low": 0.8678560564254076,
+   "high": 1.0550112151317943
+  },
+  {
+   "run": "max_D",
+   "group": 2,
+   "ratio": 1.2700143922124798,
+   "low": 1.180039504056886,
+   "high": 1.3668496273910162
+  },
+  {
+   "run": "max_D",
+   "group": 3,
+   "ratio": 1.2817204087232803,
+   "low": 1.147531316102572,
+   "high": 1.4316011973575904
+  }
+ ],
+ "urine_summary_max_C": [
+  {
+   "group": 0,
+   "field": "URXUMA",
+   "n": 415,
+   "median": 8.82,
+   "q25": 5.715,
+   "q75": 14.13
+  },
+  {
+   "group": 0,
+   "field": "URXUCR",
+   "n": 415,
+   "median": 127.0,
+   "q25": 81.0,
+   "q75": 187.0
+  },
+  {
+   "group": 0,
+   "field": "URDACT",
+   "n": 415,
+   "median": 6.91,
+   "q25": 4.77,
+   "q75": 11.81
+  },
+  {
+   "group": 1,
+   "field": "URXUMA",
+   "n": 361,
+   "median": 11.36,
+   "q25": 6.91,
+   "q75": 17.5
+  },
+  {
+   "group": 1,
+   "field": "URXUCR",
+   "n": 361,
+   "median": 133.0,
+   "q25": 85.0,
+   "q75": 201.0
+  },
+  {
+   "group": 1,
+   "field": "URDACT",
+   "n": 361,
+   "median": 7.95,
+   "q25": 4.96,
+   "q75": 14.21
+  },
+  {
+   "group": 2,
+   "field": "URXUMA",
+   "n": 250,
+   "median": 10.645,
+   "q25": 6.8325,
+   "q75": 23.215
+  },
+  {
+   "group": 2,
+   "field": "URXUCR",
+   "n": 250,
+   "median": 146.0,
+   "q25": 79.25,
+   "q75": 210.75
+  },
+  {
+   "group": 2,
+   "field": "URDACT",
+   "n": 250,
+   "median": 8.25,
+   "q25": 5.25,
+   "q75": 15.015
+  },
+  {
+   "group": 3,
+   "field": "URXUMA",
+   "n": 47,
+   "median": 17.27,
+   "q25": 9.715,
+   "q75": 47.400000000000006
+  },
+  {
+   "group": 3,
+   "field": "URXUCR",
+   "n": 47,
+   "median": 112.0,
+   "q25": 65.5,
+   "q75": 140.5
+  },
+  {
+   "group": 3,
+   "field": "URDACT",
+   "n": 47,
+   "median": 18.92,
+   "q25": 8.82,
+   "q75": 46.06
+  }
+ ],
+ "characteristics_table_max_C": [
+  [
+   "59.5 [43.0; 68.0]",
+   "55.0 [40.0; 66.0]",
+   "58.0 [40.5; 66.0]",
+   "58.0 [49.0; 65.0]"
+  ],
+  [
+   "241/420 (57.4)",
+   "144/364 (39.6)",
+   "170/251 (67.7)",
+   "18/47 (38.3)"
+  ],
+  [
+   "179/420 (42.6)",
+   "220/364 (60.4)",
+   "81/251 (32.3)",
+   "29/47 (61.7)"
+  ],
+  [
+   "271/420 (64.5)",
+   "199/364 (54.7)",
+   "155/251 (61.8)",
+   "22/47 (46.8)"
+  ],
+  [
+   "32/420 (7.6)",
+   "40/364 (11.0)",
+   "23/251 (9.2)",
+   "13/47 (27.7)"
+  ],
+  [
+   "45/420 (10.7)",
+   "50/364 (13.7)",
+   "23/251 (9.2)",
+   "1/47 (2.1)"
+  ],
+  [
+   "33/420 (7.9)",
+   "20/364 (5.5)",
+   "33/251 (13.1)",
+   "5/47 (10.6)"
+  ],
+  [
+   "39/420 (9.3)",
+   "55/364 (15.1)",
+   "17/251 (6.8)",
+   "6/47 (12.8)"
+  ],
+  [
+   "1.4 [0.1; 8.0]",
+   "0.4 [0.0; 3.5]",
+   "0.4 [0.1; 2.3]",
+   "0.2 [0.0; 1.2]"
+  ],
+  [
+   "28.6 [26.1; 32.2]",
+   "30.3 [27.6; 33.3]",
+   "38.9 [35.3; 43.3]",
+   "31.9 [27.8; 39.3]"
+  ],
+  [
+   "99.7 [92.5; 106.4]",
+   "104.7 [97.5; 111.4]",
+   "120.8 [114.8; 130.5]",
+   "111.0 [98.2; 120.8]"
+  ],
+  [
+   "0.596 [0.555; 0.640]",
+   "0.623 [0.583; 0.663]",
+   "0.742 [0.696; 0.786]",
+   "0.656 [0.581; 0.742]"
+  ],
+  [
+   "276.0 [261.0; 300.0]",
+   "308.0 [285.0; 337.0]",
+   "331.0 [296.0; 366.5]",
+   "353.0 [307.5; 391.5]"
+  ],
+  [
+   "2.08 [1.47; 2.80]",
+   "3.82 [2.86; 5.37]",
+   "5.10 [3.64; 7.64]",
+   "9.13 [5.92; 11.96]"
+  ],
+  [
+   "8.4 [5.8; 11.0]",
+   "14.5 [10.9; 19.9]",
+   "18.8 [13.3; 26.8]",
+   "18.6 [12.1; 22.9]"
+  ],
+  [
+   "5.6 [5.2; 6.0]",
+   "5.8 [5.4; 6.4]",
+   "5.9 [5.5; 6.6]",
+   "11.4 [8.9; 13.8]"
+  ],
+  [
+   "5.5 [5.2; 5.8]",
+   "5.6 [5.3; 6.0]",
+   "5.8 [5.4; 6.2]",
+   "8.9 [8.0; 10.3]"
+  ],
+  [
+   "25/420 (6.0)",
+   "50/364 (13.7)",
+   "32/251 (12.7)",
+   "31/47 (66.0)"
+  ],
+  [
+   "26/419 (6.2)",
+   "47/364 (12.9)",
+   "39/251 (15.5)",
+   "30/47 (63.8)"
+  ],
+  [
+   "88.0 [70.8; 109.0]",
+   "166.0 [131.0; 209.3]",
+   "111.0 [88.0; 137.0]",
+   "188.0 [144.0; 257.5]"
+  ],
+  [
+   "57.0 [49.0; 66.0]",
+   "42.0 [38.0; 48.0]",
+   "49.0 [43.0; 56.0]",
+   "41.0 [35.5; 46.0]"
+  ],
+  [
+   "1.52 [1.16; 2.07]",
+   "3.79 [2.83; 5.20]",
+   "2.25 [1.65; 3.01]",
+   "4.41 [3.42; 6.65]"
+  ],
+  [
+   "196.0 [165.0; 218.0]",
+   "190.0 [163.0; 222.0]",
+   "185.0 [159.5; 211.0]",
+   "179.0 [144.0; 228.0]"
+  ],
+  [
+   "118.5 [93.0; 140.3]",
+   "115.0 [91.0; 142.0]",
+   "112.0 [94.0; 138.5]",
+   "100.0 [72.0; 138.0]"
+  ],
+  [
+   "103/420 (24.5)",
+   "110/362 (30.4)",
+   "60/249 (24.1)",
+   "23/47 (48.9)"
+  ],
+  [
+   "1.69 [0.84; 3.12]",
+   "2.17 [1.14; 4.03]",
+   "6.88 [3.71; 11.40]",
+   "4.12 [2.21; 7.52]"
+  ],
+  [
+   "4/420 (1.0)",
+   "8/364 (2.2)",
+   "75/251 (29.9)",
+   "8/47 (17.0)"
+  ],
+  [
+   "291.5 [249.8; 345.0]",
+   "339.0 [291.5; 404.5]",
+   "339.0 [279.6; 392.6]",
+   "261.7 [205.2; 318.2]"
+  ],
+  [
+   "119.5 [111.0; 131.7]",
+   "122.0 [113.3; 132.4]",
+   "119.0 [109.8; 130.0]",
+   "124.7 [118.7; 133.3]"
+  ],
+  [
+   "73.2 [67.1; 80.3]",
+   "75.7 [69.3; 83.0]",
+   "77.3 [71.3; 83.0]",
+   "78.3 [73.2; 85.0]"
+  ],
+  [
+   "144/420 (34.3)",
+   "148/364 (40.7)",
+   "120/251 (47.8)",
+   "20/47 (42.6)"
+  ],
+  [
+   "112/420 (26.7)",
+   "128/364 (35.2)",
+   "104/251 (41.4)",
+   "18/47 (38.3)"
+  ],
+  [
+   "0.83 [0.73; 0.98]",
+   "0.87 [0.74; 1.03]",
+   "0.79 [0.70; 0.93]",
+   "0.80 [0.63; 0.92]"
+  ],
+  [
+   "92.2 [78.9; 104.5]",
+   "94.3 [77.7; 107.3]",
+   "95.5 [82.5; 105.6]",
+   "100.0 [91.3; 110.1]"
+  ],
+  [
+   "8.82 [5.72; 14.13]",
+   "11.36 [6.91; 17.50]",
+   "10.65 [6.83; 23.22]",
+   "17.27 [9.72; 47.40]"
+  ],
+  [
+   "127.00 [81.00; 187.00]",
+   "133.00 [85.00; 201.00]",
+   "146.00 [79.25; 210.75]",
+   "112.00 [65.50; 140.50]"
+  ],
+  [
+   "6.91 [4.77; 11.81]",
+   "7.95 [4.96; 14.21]",
+   "8.25 [5.25; 15.02]",
+   "18.92 [8.82; 46.06]"
+  ],
+  [
+   "17.0 [13.0; 24.0]",
+   "23.0 [16.0; 33.0]",
+   "21.0 [15.0; 29.0]",
+   "29.0 [16.0; 37.0]"
+  ],
+  [
+   "51/415 (12.3)",
+   "114/362 (31.5)",
+   "68/251 (27.1)",
+   "19/47 (40.4)"
+  ],
+  [
+   "20.0 [17.0; 24.0]",
+   "21.0 [17.0; 26.0]",
+   "20.0 [16.0; 24.0]",
+   "23.0 [17.0; 29.0]"
+  ],
+  [
+   "18.0 [13.0; 28.0]",
+   "24.0 [18.0; 37.0]",
+   "25.0 [18.0; 36.0]",
+   "36.0 [26.0; 58.5]"
+  ],
+  [
+   "79.0 [67.0; 92.0]",
+   "83.0 [70.0; 101.0]",
+   "88.0 [75.5; 108.0]",
+   "94.0 [79.0; 113.0]"
+  ],
+  [
+   "8.6 [5.1; 10.3]",
+   "8.6 [5.1; 10.3]",
+   "6.8 [5.1; 8.6]",
+   "6.8 [5.1; 11.1]"
+  ],
+  [
+   "41.0 [39.0; 43.0]",
+   "41.0 [39.0; 43.0]",
+   "39.0 [37.0; 41.0]",
+   "40.0 [38.0; 42.0]"
+  ],
+  [
+   "12/420 (2.9)",
+   "8/364 (2.2)",
+   "13/251 (5.2)",
+   "1/47 (2.1)"
+  ],
+  [
+   "246.0 [207.3; 279.0]",
+   "252.0 [215.0; 292.3]",
+   "270.0 [227.0; 323.0]",
+   "260.5 [215.5; 297.8]"
+  ],
+  [
+   "8/418 (1.9)",
+   "10/364 (2.7)",
+   "1/249 (0.4)",
+   "3/46 (6.5)"
+  ],
+  [
+   "1.17 [0.87; 1.60]",
+   "1.02 [0.77; 1.40]",
+   "0.98 [0.71; 1.38]",
+   "0.95 [0.81; 1.30]"
+  ],
+  [
+   "80/349 (22.9)",
+   "44/304 (14.5)",
+   "27/206 (13.1)",
+   "5/42 (11.9)"
+  ],
+  [
+   "4.80 [4.00; 5.90]",
+   "5.40 [4.50; 6.50]",
+   "6.10 [5.10; 7.90]",
+   "6.30 [5.45; 7.70]"
+  ],
+  [
+   "30/420 (7.1)",
+   "38/364 (10.4)",
+   "60/251 (23.9)",
+   "10/47 (21.3)"
+  ],
+  [
+   "4.9-10.0",
+   "7.5-14.0",
+   "18.8-29.7",
+   "10.7-35.7"
+  ],
+  [
+   "5/420 (1.2)",
+   "11/364 (3.0)",
+   "20/251 (8.0)",
+   "6/47 (12.8)"
+  ],
+  [
+   "0.4-2.8",
+   "1.5-5.3",
+   "4.9-12.0",
+   "4.8-25.7"
+  ],
+  [
+   "3/420 (0.7)",
+   "1/364 (0.3)",
+   "8/251 (3.2)",
+   "5/47 (10.6)"
+  ],
+  [
+   "0.1-2.1",
+   "0.0-1.5",
+   "1.4-6.2",
+   "3.5-23.1"
+  ]
+ ],
+ "data_audit": {
+  "source_rows": 11933,
+  "insulin_unknown_all": 197,
+  "base_insulin_yes": 119,
+  "base_insulin_unknown": 0,
+  "fast_unknown_after_insulin": 1,
+  "fast_short_after_insulin": 988,
+  "fast_long_after_insulin": 19,
+  "crp_rows": 8727,
+  "crp_below_lod": 186,
+  "unknown_alcohol_A": 139,
+  "zero_fasting_weight_A": 0,
+  "new_n": {
+   "A": 1082,
+   "B": 1075,
+   "C": 1082,
+   "D": 1075
+  }
+ }
+}
