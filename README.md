@@ -93,7 +93,7 @@ Everything goes to `results/` (not tracked by git):
 
 On Windows 11 with Python 3.12 and the versions in `uv.lock`, the outputs match the original files exactly, and both figures are identical pixel for pixel. Other operating systems or processors may give tiny floating-point differences. A test that fails by a small relative margin points to such a difference, not to a different analysis; changed cluster sizes or cohort counts would mean a real discrepancy.
 
-One raw file has changed on the CDC site since the analysis. In the current ALB_CR_L file, urine albumin values below the detection limit are coded 0.01 mg/L instead of 0.21 mg/L, so the download step reports a hash mismatch for it. The urine medians and quartiles by cluster are the same with either version.
+One raw file on the CDC site differs from the copy used in the analysis. The analysis used the ALB_CR_L release dated 6 March 2025; CDC replaced it with a release dated 7 April 2025. The only change is in the 488 urine albumin values below the detection limit, now coded 0.01 mg/L instead of 0.21 mg/L (with the albumin-to-creatinine ratio recomputed for those rows). The download step therefore reports a hash mismatch for this file. Urine measures were used only descriptively, and the urine medians and quartiles by cluster are the same with either release.
 
 ## Citation
 
